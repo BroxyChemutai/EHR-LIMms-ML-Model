@@ -1,0 +1,769 @@
+pregnancies,glucose,blood_pressure,skin_thickness,insulin,bmi,diabetes_pedigree_function,age,outcome,Predicted,Prob_No_Diabetes,Prob_Diabetes,Risk_Flag,Patient_Name,Collection_Date,Sample_Type,Test_Ordered,Payment_Status,Doctor_ID,Doctor_Work_ID,Location
+6,148,72,35,0,33.6,0.627,50,1,1,0.1,0.9,High Risk,Patient_1,2025-08-17 12:44:47.442356,Plasma,HbA1c,Pending,1615,DOC-WORK-67792,KwaZulu-Natal
+1,85,66,29,0,26.6,0.351,31,0,0,0.98,0.02,Low Risk,Patient_2,2025-08-24 12:44:47.442356,Plasma,Insulin Sensitivity,Rejected,1618,DOC-WORK-79538,Western Cape
+8,183,64,0,0,23.3,0.672,32,1,1,0.32,0.68,High Risk,Patient_3,2025-05-13 12:44:47.442356,Urine,Lipid Panel,Pending,1879,DOC-WORK-21446,Eastern Cape
+1,89,66,23,94,28.1,0.167,21,0,0,1.0,0.0,Low Risk,Patient_4,2025-08-17 12:44:47.442356,Urine,HbA1c,Paid,1637,DOC-WORK-37814,North West
+0,137,40,35,168,43.1,2.288,33,1,1,0.11,0.89,High Risk,Patient_5,2024-09-20 12:44:47.442356,Tissue,HbA1c,Rejected,1338,DOC-WORK-67690,Western Cape
+5,116,74,0,0,25.6,0.201,30,0,0,0.95,0.05,Low Risk,Patient_6,2024-11-26 12:44:47.442356,Urine,Glucose Test,Paid,1218,DOC-WORK-15356,Limpopo
+3,78,50,32,88,31.0,0.248,26,1,1,0.29,0.71,High Risk,Patient_7,2025-02-04 12:44:47.442356,Blood,Glucose Test,Paid,1603,DOC-WORK-98404,Limpopo
+10,115,0,0,0,35.3,0.134,29,0,1,0.45,0.55,High Risk,Patient_8,2025-01-28 12:44:47.442356,Urine,HbA1c,Rejected,1737,DOC-WORK-69060,Eastern Cape
+2,197,70,45,543,30.5,0.158,53,1,1,0.13,0.87,High Risk,Patient_9,2025-02-06 12:44:47.442356,Blood,Glucose Test,Pending,1998,DOC-WORK-58400,Northern Cape
+8,125,96,0,0,0.0,0.232,54,1,1,0.33,0.67,High Risk,Patient_10,2025-04-05 12:44:47.442356,Blood,Glucose Test,Pending,1654,DOC-WORK-74062,KwaZulu-Natal
+4,110,92,0,0,37.6,0.191,30,0,0,0.7,0.3,Low Risk,Patient_11,2024-09-17 12:44:47.442356,Urine,Lipid Panel,Rejected,1684,DOC-WORK-41199,Gauteng
+10,168,74,0,0,38.0,0.537,34,1,1,0.15,0.85,High Risk,Patient_12,2025-05-29 12:44:47.442356,Plasma,HbA1c,Paid,1562,DOC-WORK-26349,Northern Cape
+10,139,80,0,0,27.1,1.441,57,0,0,0.91,0.09,Low Risk,Patient_13,2025-01-23 12:44:47.442356,Blood,HbA1c,Pending,1552,DOC-WORK-21379,KwaZulu-Natal
+1,189,60,23,846,30.1,0.398,59,1,1,0.16,0.84,High Risk,Patient_14,2024-11-27 12:44:47.442356,Tissue,Glucose Test,Paid,1817,DOC-WORK-23590,KwaZulu-Natal
+5,166,72,19,175,25.8,0.587,51,1,1,0.13,0.87,High Risk,Patient_15,2025-08-20 12:44:47.442356,Urine,Lipid Panel,Paid,1306,DOC-WORK-86095,North West
+7,100,0,0,0,30.0,0.484,32,1,1,0.2,0.8,High Risk,Patient_16,2025-02-12 12:44:47.442356,Blood,Glucose Test,Paid,1276,DOC-WORK-36628,Western Cape
+0,118,84,47,230,45.8,0.551,31,1,1,0.16,0.84,High Risk,Patient_17,2024-12-21 12:44:47.442356,Plasma,Glucose Test,Pending,1856,DOC-WORK-55123,Western Cape
+7,107,74,0,0,29.6,0.254,31,1,1,0.18,0.82,High Risk,Patient_18,2024-12-05 12:44:47.442356,Blood,Lipid Panel,Paid,1224,DOC-WORK-79757,Limpopo
+1,103,30,38,83,43.3,0.183,33,0,0,0.8,0.2,Low Risk,Patient_19,2024-10-09 12:44:47.442356,Tissue,Insulin Sensitivity,Paid,1094,DOC-WORK-18157,Western Cape
+1,115,70,30,96,34.6,0.529,32,1,1,0.19,0.81,High Risk,Patient_20,2024-10-22 12:44:47.442356,Urine,Lipid Panel,Rejected,1966,DOC-WORK-79936,Gauteng
+3,126,88,41,235,39.3,0.704,27,0,0,0.91,0.09,Low Risk,Patient_21,2025-03-16 12:44:47.442356,Urine,Insulin Sensitivity,Paid,1667,DOC-WORK-26728,Free State
+8,99,84,0,0,35.4,0.388,50,0,0,0.85,0.15,Low Risk,Patient_22,2025-08-16 12:44:47.442356,Blood,Lipid Panel,Paid,1300,DOC-WORK-51328,KwaZulu-Natal
+7,196,90,0,0,39.8,0.451,41,1,1,0.05,0.95,High Risk,Patient_23,2025-07-02 12:44:47.442356,Plasma,HbA1c,Pending,1394,DOC-WORK-70380,Gauteng
+9,119,80,35,0,29.0,0.263,29,1,0,0.66,0.34,Low Risk,Patient_24,2025-03-29 12:44:47.442356,Plasma,Glucose Test,Paid,1671,DOC-WORK-32835,Eastern Cape
+11,143,94,33,146,36.6,0.254,51,1,1,0.18,0.82,High Risk,Patient_25,2025-09-08 12:44:47.442356,Blood,Lipid Panel,Pending,1759,DOC-WORK-11822,KwaZulu-Natal
+10,125,70,26,115,31.1,0.205,41,1,1,0.3,0.7,High Risk,Patient_26,2025-07-11 12:44:47.442356,Blood,HbA1c,Rejected,1426,DOC-WORK-92200,Gauteng
+7,147,76,0,0,39.4,0.257,43,1,1,0.18,0.82,High Risk,Patient_27,2024-10-25 12:44:47.442356,Blood,Lipid Panel,Paid,1950,DOC-WORK-54111,North West
+1,97,66,15,140,23.2,0.487,22,0,0,0.99,0.01,Low Risk,Patient_28,2024-09-23 12:44:47.442356,Blood,Insulin Sensitivity,Pending,1343,DOC-WORK-50432,North West
+13,145,82,19,110,22.2,0.245,57,0,0,0.88,0.12,Low Risk,Patient_29,2025-01-30 12:44:47.442356,Blood,Insulin Sensitivity,Rejected,1128,DOC-WORK-70228,Free State
+5,117,92,0,0,34.1,0.337,38,0,0,0.82,0.18,Low Risk,Patient_30,2025-03-23 12:44:47.442356,Blood,HbA1c,Paid,1080,DOC-WORK-39006,KwaZulu-Natal
+5,109,75,26,0,36.0,0.546,60,0,1,0.27,0.73,High Risk,Patient_31,2025-02-17 12:44:47.442356,Blood,Insulin Sensitivity,Paid,1096,DOC-WORK-42618,KwaZulu-Natal
+3,158,76,36,245,31.6,0.851,28,1,1,0.27,0.73,High Risk,Patient_32,2025-05-29 12:44:47.442356,Plasma,Glucose Test,Rejected,1545,DOC-WORK-13413,Gauteng
+3,88,58,11,54,24.8,0.267,22,0,0,0.99,0.01,Low Risk,Patient_33,2024-10-12 12:44:47.442356,Plasma,HbA1c,Rejected,1594,DOC-WORK-82132,Limpopo
+6,92,92,0,0,19.9,0.188,28,0,0,0.91,0.09,Low Risk,Patient_34,2025-03-13 12:44:47.442356,Blood,Glucose Test,Pending,1226,DOC-WORK-17003,Free State
+10,122,78,31,0,27.6,0.512,45,0,0,0.81,0.19,Low Risk,Patient_35,2024-10-02 12:44:47.442356,Plasma,Insulin Sensitivity,Paid,1058,DOC-WORK-74805,KwaZulu-Natal
+4,103,60,33,192,24.0,0.966,33,0,0,0.89,0.11,Low Risk,Patient_36,2025-03-25 12:44:47.442356,Plasma,HbA1c,Pending,1772,DOC-WORK-12035,Eastern Cape
+11,138,76,0,0,33.2,0.42,35,0,0,0.79,0.21,Low Risk,Patient_37,2025-05-30 12:44:47.442356,Blood,HbA1c,Rejected,1981,DOC-WORK-36721,Northern Cape
+9,102,76,37,0,32.9,0.665,46,1,1,0.15,0.85,High Risk,Patient_38,2025-05-06 12:44:47.442356,Plasma,Lipid Panel,Rejected,1419,DOC-WORK-42839,KwaZulu-Natal
+2,90,68,42,0,38.2,0.503,27,1,1,0.38,0.62,High Risk,Patient_39,2025-01-19 12:44:47.442356,Urine,Glucose Test,Paid,1004,DOC-WORK-93454,Limpopo
+4,111,72,47,207,37.1,1.39,56,1,0,0.57,0.43,Low Risk,Patient_40,2024-09-19 12:44:47.442356,Blood,Glucose Test,Pending,1229,DOC-WORK-68173,Mpumalanga
+3,180,64,25,70,34.0,0.271,26,0,0,0.72,0.28,Low Risk,Patient_41,2024-12-03 12:44:47.442356,Plasma,HbA1c,Rejected,1621,DOC-WORK-32254,Gauteng
+7,133,84,0,0,40.2,0.696,37,0,0,0.71,0.29,Low Risk,Patient_42,2024-12-20 12:44:47.442356,Plasma,Lipid Panel,Pending,1249,DOC-WORK-27113,Northern Cape
+7,106,92,18,0,22.7,0.235,48,0,0,0.92,0.08,Low Risk,Patient_43,2024-11-23 12:44:47.442356,Plasma,Lipid Panel,Rejected,1027,DOC-WORK-12319,Northern Cape
+9,171,110,24,240,45.4,0.721,54,1,1,0.11,0.89,High Risk,Patient_44,2025-08-16 12:44:47.442356,Blood,Lipid Panel,Pending,1380,DOC-WORK-12201,Western Cape
+7,159,64,0,0,27.4,0.294,40,0,0,0.73,0.27,Low Risk,Patient_45,2024-12-30 12:44:47.442356,Urine,HbA1c,Rejected,1666,DOC-WORK-61771,Limpopo
+0,180,66,39,0,42.0,1.893,25,1,1,0.05,0.95,High Risk,Patient_46,2025-05-31 12:44:47.442356,Blood,Glucose Test,Paid,1033,DOC-WORK-48493,Western Cape
+1,146,56,0,0,29.7,0.564,29,0,0,0.75,0.25,Low Risk,Patient_47,2025-09-08 12:44:47.442356,Blood,Glucose Test,Paid,1002,DOC-WORK-56275,North West
+2,71,70,27,0,28.0,0.586,22,0,0,1.0,0.0,Low Risk,Patient_48,2025-04-01 12:44:47.442356,Blood,Lipid Panel,Pending,1778,DOC-WORK-47461,Gauteng
+7,103,66,32,0,39.1,0.344,31,1,1,0.22,0.78,High Risk,Patient_49,2024-10-30 12:44:47.442356,Tissue,Glucose Test,Rejected,1438,DOC-WORK-84101,Free State
+7,105,0,0,0,0.0,0.305,24,0,0,0.75,0.25,Low Risk,Patient_50,2024-12-23 12:44:47.442356,Plasma,Glucose Test,Rejected,1216,DOC-WORK-86089,Western Cape
+1,103,80,11,82,19.4,0.491,22,0,0,1.0,0.0,Low Risk,Patient_51,2025-08-06 12:44:47.442356,Plasma,Glucose Test,Pending,1655,DOC-WORK-78348,Limpopo
+1,101,50,15,36,24.2,0.526,26,0,0,0.99,0.01,Low Risk,Patient_52,2025-02-26 12:44:47.442356,Tissue,HbA1c,Paid,1735,DOC-WORK-93757,North West
+5,88,66,21,23,24.4,0.342,30,0,0,0.98,0.02,Low Risk,Patient_53,2025-06-04 12:44:47.442356,Blood,Glucose Test,Rejected,1109,DOC-WORK-50911,Gauteng
+8,176,90,34,300,33.7,0.467,58,1,1,0.02,0.98,High Risk,Patient_54,2025-08-26 12:44:47.442356,Plasma,Glucose Test,Paid,1121,DOC-WORK-79770,Northern Cape
+7,150,66,42,342,34.7,0.718,42,0,1,0.34,0.66,High Risk,Patient_55,2025-06-22 12:44:47.442356,Urine,Glucose Test,Rejected,1893,DOC-WORK-71682,Free State
+1,73,50,10,0,23.0,0.248,21,0,0,0.97,0.03,Low Risk,Patient_56,2025-07-25 12:44:47.442356,Blood,HbA1c,Paid,1070,DOC-WORK-19700,Gauteng
+7,187,68,39,304,37.7,0.254,41,1,1,0.06,0.94,High Risk,Patient_57,2025-06-07 12:44:47.442356,Blood,HbA1c,Paid,1601,DOC-WORK-12824,Gauteng
+0,100,88,60,110,46.8,0.962,31,0,0,0.82,0.18,Low Risk,Patient_58,2025-06-05 12:44:47.442356,Plasma,Glucose Test,Rejected,1825,DOC-WORK-51916,Eastern Cape
+0,146,82,0,0,40.5,1.781,44,0,0,0.7,0.3,Low Risk,Patient_59,2025-01-24 12:44:47.442356,Blood,Glucose Test,Pending,1560,DOC-WORK-95221,Free State
+0,105,64,41,142,41.5,0.173,22,0,0,0.97,0.03,Low Risk,Patient_60,2024-10-12 12:44:47.442356,Urine,HbA1c,Paid,1366,DOC-WORK-24222,Free State
+2,84,0,0,0,0.0,0.304,21,0,0,0.99,0.01,Low Risk,Patient_61,2024-12-28 12:44:47.442356,Blood,HbA1c,Paid,1179,DOC-WORK-46757,Northern Cape
+8,133,72,0,0,32.9,0.27,39,1,1,0.22,0.78,High Risk,Patient_62,2025-08-03 12:44:47.442356,Blood,HbA1c,Pending,1016,DOC-WORK-34839,KwaZulu-Natal
+5,44,62,0,0,25.0,0.587,36,0,0,0.98,0.02,Low Risk,Patient_63,2025-05-31 12:44:47.442356,Urine,Glucose Test,Paid,1930,DOC-WORK-55113,Eastern Cape
+2,141,58,34,128,25.4,0.699,24,0,0,0.85,0.15,Low Risk,Patient_64,2025-04-21 12:44:47.442356,Tissue,Lipid Panel,Paid,1142,DOC-WORK-42340,Western Cape
+7,114,66,0,0,32.8,0.258,42,1,1,0.11,0.89,High Risk,Patient_65,2025-04-29 12:44:47.442356,Tissue,Glucose Test,Paid,1504,DOC-WORK-53604,Limpopo
+5,99,74,27,0,29.0,0.203,32,0,0,0.79,0.21,Low Risk,Patient_66,2025-02-26 12:44:47.442356,Urine,Insulin Sensitivity,Pending,1410,DOC-WORK-49938,Gauteng
+0,109,88,30,0,32.5,0.855,38,1,0,0.51,0.49,Low Risk,Patient_67,2024-09-23 12:44:47.442356,Plasma,Glucose Test,Rejected,1429,DOC-WORK-47810,Western Cape
+2,109,92,0,0,42.7,0.845,54,0,1,0.4,0.6,High Risk,Patient_68,2025-03-30 12:44:47.442356,Blood,Lipid Panel,Rejected,1474,DOC-WORK-59489,KwaZulu-Natal
+1,95,66,13,38,19.6,0.334,25,0,0,1.0,0.0,Low Risk,Patient_69,2025-04-05 12:44:47.442356,Urine,Insulin Sensitivity,Rejected,1543,DOC-WORK-21742,North West
+4,146,85,27,100,28.9,0.189,27,0,0,0.95,0.05,Low Risk,Patient_70,2025-07-07 12:44:47.442356,Blood,HbA1c,Pending,1411,DOC-WORK-48151,Northern Cape
+2,100,66,20,90,32.9,0.867,28,1,1,0.39,0.61,High Risk,Patient_71,2025-03-29 12:44:47.442356,Urine,Insulin Sensitivity,Pending,1782,DOC-WORK-95331,KwaZulu-Natal
+5,139,64,35,140,28.6,0.411,26,0,0,0.88,0.12,Low Risk,Patient_72,2025-07-02 12:44:47.442356,Urine,Insulin Sensitivity,Pending,1158,DOC-WORK-76675,Limpopo
+13,126,90,0,0,43.4,0.583,42,1,0,0.6,0.4,Low Risk,Patient_73,2024-12-19 12:44:47.442356,Blood,Lipid Panel,Pending,1746,DOC-WORK-84944,North West
+4,129,86,20,270,35.1,0.231,23,0,0,0.87,0.13,Low Risk,Patient_74,2025-05-02 12:44:47.442356,Tissue,Insulin Sensitivity,Pending,1187,DOC-WORK-34698,Northern Cape
+1,79,75,30,0,32.0,0.396,22,0,0,0.99,0.01,Low Risk,Patient_75,2024-10-17 12:44:47.442356,Tissue,Insulin Sensitivity,Rejected,1698,DOC-WORK-37126,North West
+1,0,48,20,0,24.7,0.14,22,0,0,1.0,0.0,Low Risk,Patient_76,2024-12-11 12:44:47.442356,Tissue,HbA1c,Rejected,1444,DOC-WORK-24796,Free State
+7,62,78,0,0,32.6,0.391,41,0,0,0.91,0.09,Low Risk,Patient_77,2024-09-15 12:44:47.442356,Blood,Insulin Sensitivity,Pending,1969,DOC-WORK-46611,Northern Cape
+5,95,72,33,0,37.7,0.37,27,0,0,0.8,0.2,Low Risk,Patient_78,2024-12-11 12:44:47.442356,Urine,Insulin Sensitivity,Rejected,1020,DOC-WORK-76641,Northern Cape
+0,131,0,0,0,43.2,0.27,26,1,1,0.25,0.75,High Risk,Patient_79,2025-01-24 12:44:47.442356,Plasma,Glucose Test,Rejected,1631,DOC-WORK-89637,Limpopo
+2,112,66,22,0,25.0,0.307,24,0,0,0.97,0.03,Low Risk,Patient_80,2025-02-28 12:44:47.442356,Blood,Lipid Panel,Pending,1141,DOC-WORK-97651,Gauteng
+3,113,44,13,0,22.4,0.14,22,0,0,0.94,0.06,Low Risk,Patient_81,2025-03-24 12:44:47.442356,Blood,HbA1c,Pending,1671,DOC-WORK-35715,Gauteng
+2,74,0,0,0,0.0,0.102,22,0,0,0.98,0.02,Low Risk,Patient_82,2024-11-30 12:44:47.442356,Plasma,Glucose Test,Paid,1466,DOC-WORK-25678,Free State
+7,83,78,26,71,29.3,0.767,36,0,0,0.92,0.08,Low Risk,Patient_83,2025-06-29 12:44:47.442356,Blood,Glucose Test,Pending,1888,DOC-WORK-90652,Free State
+0,101,65,28,0,24.6,0.237,22,0,0,1.0,0.0,Low Risk,Patient_84,2025-07-04 12:44:47.442356,Tissue,HbA1c,Pending,1654,DOC-WORK-39900,North West
+5,137,108,0,0,48.8,0.227,37,1,0,0.53,0.47,Low Risk,Patient_85,2025-04-13 12:44:47.442356,Tissue,Glucose Test,Rejected,1621,DOC-WORK-41321,Mpumalanga
+2,110,74,29,125,32.4,0.698,27,0,0,0.88,0.12,Low Risk,Patient_86,2025-05-08 12:44:47.442356,Urine,Lipid Panel,Pending,1169,DOC-WORK-50243,Western Cape
+13,106,72,54,0,36.6,0.178,45,0,0,0.61,0.39,Low Risk,Patient_87,2025-02-24 12:44:47.442356,Urine,Lipid Panel,Rejected,1854,DOC-WORK-90107,Eastern Cape
+2,100,68,25,71,38.5,0.324,26,0,0,0.98,0.02,Low Risk,Patient_88,2024-12-16 12:44:47.442356,Plasma,Glucose Test,Rejected,1530,DOC-WORK-69778,Northern Cape
+15,136,70,32,110,37.1,0.153,43,1,1,0.19,0.81,High Risk,Patient_89,2025-05-11 12:44:47.442356,Urine,HbA1c,Pending,1976,DOC-WORK-94085,Limpopo
+1,107,68,19,0,26.5,0.165,24,0,0,0.99,0.01,Low Risk,Patient_90,2024-11-10 12:44:47.442356,Plasma,HbA1c,Rejected,1625,DOC-WORK-16134,KwaZulu-Natal
+1,80,55,0,0,19.1,0.258,21,0,0,1.0,0.0,Low Risk,Patient_91,2025-03-19 12:44:47.442356,Urine,Glucose Test,Paid,1496,DOC-WORK-74278,Western Cape
+4,123,80,15,176,32.0,0.443,34,0,0,0.77,0.23,Low Risk,Patient_92,2025-08-21 12:44:47.442356,Blood,Glucose Test,Rejected,1011,DOC-WORK-43466,Gauteng
+7,81,78,40,48,46.7,0.261,42,0,0,0.87,0.13,Low Risk,Patient_93,2025-05-18 12:44:47.442356,Tissue,HbA1c,Pending,1276,DOC-WORK-21754,Mpumalanga
+4,134,72,0,0,23.8,0.277,60,1,1,0.41,0.59,High Risk,Patient_94,2024-10-17 12:44:47.442356,Tissue,HbA1c,Pending,1584,DOC-WORK-37664,Gauteng
+2,142,82,18,64,24.7,0.761,21,0,0,0.92,0.08,Low Risk,Patient_95,2024-12-29 12:44:47.442356,Blood,Lipid Panel,Pending,1923,DOC-WORK-95515,Western Cape
+6,144,72,27,228,33.9,0.255,40,0,0,0.82,0.18,Low Risk,Patient_96,2025-06-13 12:44:47.442356,Tissue,HbA1c,Paid,1003,DOC-WORK-44364,Western Cape
+2,92,62,28,0,31.6,0.13,24,0,0,0.93,0.07,Low Risk,Patient_97,2025-08-04 12:44:47.442356,Plasma,Glucose Test,Paid,1187,DOC-WORK-93945,Western Cape
+1,71,48,18,76,20.4,0.323,22,0,0,0.99,0.01,Low Risk,Patient_98,2024-12-06 12:44:47.442356,Plasma,HbA1c,Rejected,1789,DOC-WORK-44513,Free State
+6,93,50,30,64,28.7,0.356,23,0,0,0.96,0.04,Low Risk,Patient_99,2024-10-01 12:44:47.442356,Tissue,Lipid Panel,Rejected,1360,DOC-WORK-36548,North West
+1,122,90,51,220,49.7,0.325,31,1,1,0.11,0.89,High Risk,Patient_100,2025-01-22 12:44:47.442356,Urine,HbA1c,Rejected,1290,DOC-WORK-14039,Free State
+1,163,72,0,0,39.0,1.222,33,1,1,0.03,0.97,High Risk,Patient_101,2025-04-15 12:44:47.442356,Tissue,Lipid Panel,Paid,1433,DOC-WORK-34089,Mpumalanga
+1,151,60,0,0,26.1,0.179,22,0,0,0.72,0.28,Low Risk,Patient_102,2025-07-16 12:44:47.442356,Plasma,Insulin Sensitivity,Pending,1895,DOC-WORK-90190,Western Cape
+0,125,96,0,0,22.5,0.262,21,0,0,0.99,0.01,Low Risk,Patient_103,2025-09-04 12:44:47.442356,Tissue,Lipid Panel,Paid,1169,DOC-WORK-33627,Mpumalanga
+1,81,72,18,40,26.6,0.283,24,0,0,1.0,0.0,Low Risk,Patient_104,2024-12-15 12:44:47.442356,Blood,Glucose Test,Pending,1498,DOC-WORK-56935,Northern Cape
+2,85,65,0,0,39.6,0.93,27,0,0,0.89,0.11,Low Risk,Patient_105,2025-04-04 12:44:47.442356,Urine,Insulin Sensitivity,Paid,1270,DOC-WORK-30096,North West
+1,126,56,29,152,28.7,0.801,21,0,0,0.99,0.01,Low Risk,Patient_106,2025-07-25 12:44:47.442356,Blood,Glucose Test,Rejected,1403,DOC-WORK-95720,Gauteng
+1,96,122,0,0,22.4,0.207,27,0,0,0.97,0.03,Low Risk,Patient_107,2025-01-08 12:44:47.442356,Plasma,HbA1c,Pending,1476,DOC-WORK-94911,KwaZulu-Natal
+4,144,58,28,140,29.5,0.287,37,0,0,0.89,0.11,Low Risk,Patient_108,2025-05-15 12:44:47.442356,Plasma,Glucose Test,Paid,1432,DOC-WORK-55076,Eastern Cape
+3,83,58,31,18,34.3,0.336,25,0,0,0.99,0.01,Low Risk,Patient_109,2025-07-18 12:44:47.442356,Plasma,Insulin Sensitivity,Pending,1891,DOC-WORK-46906,North West
+0,95,85,25,36,37.4,0.247,24,1,0,0.94,0.06,Low Risk,Patient_110,2025-02-11 12:44:47.442356,Tissue,Insulin Sensitivity,Paid,1689,DOC-WORK-46107,Northern Cape
+3,171,72,33,135,33.3,0.199,24,1,1,0.13,0.87,High Risk,Patient_111,2024-10-15 12:44:47.442356,Blood,Lipid Panel,Paid,1963,DOC-WORK-55865,KwaZulu-Natal
+8,155,62,26,495,34.0,0.543,46,1,1,0.14,0.86,High Risk,Patient_112,2024-10-15 12:44:47.442356,Blood,Glucose Test,Pending,1115,DOC-WORK-20204,Western Cape
+1,89,76,34,37,31.2,0.192,23,0,0,0.95,0.05,Low Risk,Patient_113,2025-03-30 12:44:47.442356,Blood,Glucose Test,Pending,1774,DOC-WORK-52190,Eastern Cape
+4,76,62,0,0,34.0,0.391,25,0,0,0.94,0.06,Low Risk,Patient_114,2025-08-08 12:44:47.442356,Blood,HbA1c,Rejected,1564,DOC-WORK-10497,Gauteng
+7,160,54,32,175,30.5,0.588,39,1,1,0.15,0.85,High Risk,Patient_115,2025-02-23 12:44:47.442356,Urine,Lipid Panel,Pending,1210,DOC-WORK-99871,Limpopo
+4,146,92,0,0,31.2,0.539,61,1,1,0.1,0.9,High Risk,Patient_116,2025-05-05 12:44:47.442356,Tissue,Glucose Test,Rejected,1335,DOC-WORK-10666,Western Cape
+5,124,74,0,0,34.0,0.22,38,1,1,0.21,0.79,High Risk,Patient_117,2025-06-27 12:44:47.442356,Blood,Glucose Test,Paid,1776,DOC-WORK-33731,North West
+5,78,48,0,0,33.7,0.654,25,0,0,0.91,0.09,Low Risk,Patient_118,2025-03-30 12:44:47.442356,Plasma,Glucose Test,Rejected,1823,DOC-WORK-49198,Eastern Cape
+4,97,60,23,0,28.2,0.443,22,0,0,0.96,0.04,Low Risk,Patient_119,2025-01-08 12:44:47.442356,Blood,Insulin Sensitivity,Paid,1775,DOC-WORK-78614,Gauteng
+4,99,76,15,51,23.2,0.223,21,0,0,1.0,0.0,Low Risk,Patient_120,2025-06-23 12:44:47.442356,Blood,HbA1c,Paid,1785,DOC-WORK-61887,KwaZulu-Natal
+0,162,76,56,100,53.2,0.759,25,1,1,0.29,0.71,High Risk,Patient_121,2025-08-07 12:44:47.442356,Tissue,HbA1c,Pending,1322,DOC-WORK-55527,Northern Cape
+6,111,64,39,0,34.2,0.26,24,0,0,0.89,0.11,Low Risk,Patient_122,2025-03-21 12:44:47.442356,Blood,Glucose Test,Pending,1633,DOC-WORK-55906,Mpumalanga
+2,107,74,30,100,33.6,0.404,23,0,0,0.98,0.02,Low Risk,Patient_123,2025-02-04 12:44:47.442356,Tissue,Insulin Sensitivity,Pending,1654,DOC-WORK-23453,Free State
+5,132,80,0,0,26.8,0.186,69,0,0,0.97,0.03,Low Risk,Patient_124,2025-08-30 12:44:47.442356,Plasma,HbA1c,Rejected,1404,DOC-WORK-57917,Northern Cape
+0,113,76,0,0,33.3,0.278,23,1,1,0.3,0.7,High Risk,Patient_125,2024-09-22 12:44:47.442356,Blood,Glucose Test,Pending,1200,DOC-WORK-22425,Mpumalanga
+1,88,30,42,99,55.0,0.496,26,1,1,0.28,0.72,High Risk,Patient_126,2025-01-30 12:44:47.442356,Tissue,Glucose Test,Rejected,1703,DOC-WORK-71524,Mpumalanga
+3,120,70,30,135,42.9,0.452,30,0,0,0.83,0.17,Low Risk,Patient_127,2025-09-06 12:44:47.442356,Blood,HbA1c,Paid,1485,DOC-WORK-55004,Eastern Cape
+1,118,58,36,94,33.3,0.261,23,0,0,0.98,0.02,Low Risk,Patient_128,2025-06-07 12:44:47.442356,Plasma,Glucose Test,Paid,1127,DOC-WORK-19583,KwaZulu-Natal
+1,117,88,24,145,34.5,0.403,40,1,1,0.22,0.78,High Risk,Patient_129,2025-08-17 12:44:47.442356,Tissue,Glucose Test,Pending,1825,DOC-WORK-16113,Western Cape
+0,105,84,0,0,27.9,0.741,62,1,1,0.25,0.75,High Risk,Patient_130,2024-10-25 12:44:47.442356,Plasma,HbA1c,Pending,1754,DOC-WORK-37394,North West
+4,173,70,14,168,29.7,0.361,33,1,1,0.13,0.87,High Risk,Patient_131,2025-05-05 12:44:47.442356,Blood,Insulin Sensitivity,Paid,1237,DOC-WORK-79125,Gauteng
+9,122,56,0,0,33.3,1.114,33,1,1,0.11,0.89,High Risk,Patient_132,2025-08-25 12:44:47.442356,Blood,Glucose Test,Rejected,1141,DOC-WORK-45158,Northern Cape
+3,170,64,37,225,34.5,0.356,30,1,1,0.05,0.95,High Risk,Patient_133,2025-02-01 12:44:47.442356,Plasma,Insulin Sensitivity,Paid,1360,DOC-WORK-99624,Northern Cape
+8,84,74,31,0,38.3,0.457,39,0,0,0.6,0.4,Low Risk,Patient_134,2024-12-25 12:44:47.442356,Plasma,HbA1c,Paid,1616,DOC-WORK-47661,Free State
+2,96,68,13,49,21.1,0.647,26,0,0,0.98,0.02,Low Risk,Patient_135,2024-12-01 12:44:47.442356,Tissue,HbA1c,Paid,1626,DOC-WORK-24202,Mpumalanga
+2,125,60,20,140,33.8,0.088,31,0,0,0.93,0.07,Low Risk,Patient_136,2024-11-07 12:44:47.442356,Urine,Lipid Panel,Pending,1352,DOC-WORK-49752,KwaZulu-Natal
+0,100,70,26,50,30.8,0.597,21,0,0,0.99,0.01,Low Risk,Patient_137,2025-05-28 12:44:47.442356,Urine,HbA1c,Rejected,1625,DOC-WORK-71108,Free State
+0,93,60,25,92,28.7,0.532,22,0,0,0.98,0.02,Low Risk,Patient_138,2024-09-18 12:44:47.442356,Tissue,Insulin Sensitivity,Paid,1620,DOC-WORK-12791,Northern Cape
+0,129,80,0,0,31.2,0.703,29,0,0,0.75,0.25,Low Risk,Patient_139,2025-03-14 12:44:47.442356,Tissue,Insulin Sensitivity,Pending,1852,DOC-WORK-99038,North West
+5,105,72,29,325,36.9,0.159,28,0,0,0.96,0.04,Low Risk,Patient_140,2025-07-10 12:44:47.442356,Plasma,Lipid Panel,Paid,1504,DOC-WORK-47096,Western Cape
+3,128,78,0,0,21.1,0.268,55,0,0,0.91,0.09,Low Risk,Patient_141,2025-05-13 12:44:47.442356,Plasma,HbA1c,Pending,1696,DOC-WORK-60875,Mpumalanga
+5,106,82,30,0,39.5,0.286,38,0,0,0.78,0.22,Low Risk,Patient_142,2025-05-09 12:44:47.442356,Tissue,Lipid Panel,Rejected,1056,DOC-WORK-57350,Mpumalanga
+2,108,52,26,63,32.5,0.318,22,0,0,0.98,0.02,Low Risk,Patient_143,2024-12-01 12:44:47.442356,Tissue,HbA1c,Rejected,1928,DOC-WORK-27722,Eastern Cape
+10,108,66,0,0,32.4,0.272,42,1,1,0.18,0.82,High Risk,Patient_144,2025-05-16 12:44:47.442356,Tissue,HbA1c,Paid,1053,DOC-WORK-24319,Eastern Cape
+4,154,62,31,284,32.8,0.237,23,0,0,0.88,0.12,Low Risk,Patient_145,2024-09-12 12:44:47.442356,Urine,Lipid Panel,Pending,1691,DOC-WORK-30608,Northern Cape
+0,102,75,23,0,0.0,0.572,21,0,0,1.0,0.0,Low Risk,Patient_146,2025-07-21 12:44:47.442356,Urine,HbA1c,Rejected,1932,DOC-WORK-17600,Eastern Cape
+9,57,80,37,0,32.8,0.096,41,0,0,0.97,0.03,Low Risk,Patient_147,2025-07-05 12:44:47.442356,Urine,Glucose Test,Pending,1324,DOC-WORK-94491,Western Cape
+2,106,64,35,119,30.5,1.4,34,0,0,0.83,0.17,Low Risk,Patient_148,2025-07-06 12:44:47.442356,Tissue,HbA1c,Rejected,1761,DOC-WORK-56737,Mpumalanga
+5,147,78,0,0,33.7,0.218,65,0,1,0.45,0.55,High Risk,Patient_149,2024-10-29 12:44:47.442356,Blood,HbA1c,Rejected,1459,DOC-WORK-75718,Limpopo
+2,90,70,17,0,27.3,0.085,22,0,0,1.0,0.0,Low Risk,Patient_150,2025-05-25 12:44:47.442356,Plasma,Glucose Test,Pending,1181,DOC-WORK-75536,Limpopo
+1,136,74,50,204,37.4,0.399,24,0,0,0.75,0.25,Low Risk,Patient_151,2025-08-27 12:44:47.442356,Tissue,Lipid Panel,Paid,1250,DOC-WORK-88113,KwaZulu-Natal
+4,114,65,0,0,21.9,0.432,37,0,0,0.94,0.06,Low Risk,Patient_152,2025-07-24 12:44:47.442356,Plasma,HbA1c,Rejected,1686,DOC-WORK-15737,Northern Cape
+9,156,86,28,155,34.3,1.189,42,1,1,0.05,0.95,High Risk,Patient_153,2024-09-18 12:44:47.442356,Blood,Lipid Panel,Rejected,1195,DOC-WORK-34264,Gauteng
+1,153,82,42,485,40.6,0.687,23,0,0,0.87,0.13,Low Risk,Patient_154,2025-03-28 12:44:47.442356,Urine,Glucose Test,Rejected,1173,DOC-WORK-51683,Free State
+8,188,78,0,0,47.9,0.137,43,1,1,0.08,0.92,High Risk,Patient_155,2024-12-30 12:44:47.442356,Blood,Insulin Sensitivity,Rejected,1920,DOC-WORK-84984,KwaZulu-Natal
+7,152,88,44,0,50.0,0.337,36,1,1,0.34,0.66,High Risk,Patient_156,2025-05-30 12:44:47.442356,Plasma,Lipid Panel,Pending,1702,DOC-WORK-44738,Limpopo
+2,99,52,15,94,24.6,0.637,21,0,0,1.0,0.0,Low Risk,Patient_157,2024-10-22 12:44:47.442356,Blood,Insulin Sensitivity,Paid,1609,DOC-WORK-72880,Northern Cape
+1,109,56,21,135,25.2,0.833,23,0,0,0.97,0.03,Low Risk,Patient_158,2025-01-10 12:44:47.442356,Blood,Insulin Sensitivity,Paid,1856,DOC-WORK-70759,Mpumalanga
+2,88,74,19,53,29.0,0.229,22,0,0,1.0,0.0,Low Risk,Patient_159,2025-07-26 12:44:47.442356,Blood,HbA1c,Paid,1268,DOC-WORK-10974,Mpumalanga
+17,163,72,41,114,40.9,0.817,47,1,1,0.03,0.97,High Risk,Patient_160,2025-03-17 12:44:47.442356,Blood,Lipid Panel,Paid,1307,DOC-WORK-11828,North West
+4,151,90,38,0,29.7,0.294,36,0,0,0.77,0.23,Low Risk,Patient_161,2024-11-30 12:44:47.442356,Urine,Lipid Panel,Rejected,1832,DOC-WORK-70275,North West
+7,102,74,40,105,37.2,0.204,45,0,0,0.88,0.12,Low Risk,Patient_162,2025-07-11 12:44:47.442356,Tissue,Glucose Test,Rejected,1627,DOC-WORK-99717,Limpopo
+0,114,80,34,285,44.2,0.167,27,0,0,0.95,0.05,Low Risk,Patient_163,2025-05-26 12:44:47.442356,Urine,Glucose Test,Paid,1841,DOC-WORK-78096,Western Cape
+2,100,64,23,0,29.7,0.368,21,0,0,0.99,0.01,Low Risk,Patient_164,2025-01-22 12:44:47.442356,Tissue,Insulin Sensitivity,Pending,1923,DOC-WORK-72526,Western Cape
+0,131,88,0,0,31.6,0.743,32,1,1,0.19,0.81,High Risk,Patient_165,2025-07-17 12:44:47.442356,Blood,HbA1c,Paid,1615,DOC-WORK-32939,Eastern Cape
+6,104,74,18,156,29.9,0.722,41,1,1,0.23,0.77,High Risk,Patient_166,2025-06-22 12:44:47.442356,Blood,HbA1c,Paid,1226,DOC-WORK-25075,Eastern Cape
+3,148,66,25,0,32.5,0.256,22,0,0,0.87,0.13,Low Risk,Patient_167,2025-08-22 12:44:47.442356,Plasma,Lipid Panel,Paid,1068,DOC-WORK-96916,North West
+4,120,68,0,0,29.6,0.709,34,0,0,0.78,0.22,Low Risk,Patient_168,2025-05-25 12:44:47.442356,Tissue,HbA1c,Paid,1098,DOC-WORK-43994,Free State
+4,110,66,0,0,31.9,0.471,29,0,0,0.56,0.44,Low Risk,Patient_169,2025-08-09 12:44:47.442356,Blood,Glucose Test,Paid,1050,DOC-WORK-13320,Limpopo
+3,111,90,12,78,28.4,0.495,29,0,0,0.91,0.09,Low Risk,Patient_170,2025-07-09 12:44:47.442356,Urine,Glucose Test,Paid,1716,DOC-WORK-64168,KwaZulu-Natal
+6,102,82,0,0,30.8,0.18,36,1,1,0.24,0.76,High Risk,Patient_171,2024-11-01 12:44:47.442356,Plasma,Lipid Panel,Pending,1463,DOC-WORK-65003,Mpumalanga
+6,134,70,23,130,35.4,0.542,29,1,1,0.26,0.74,High Risk,Patient_172,2024-11-06 12:44:47.442356,Tissue,Insulin Sensitivity,Rejected,1307,DOC-WORK-59536,Mpumalanga
+2,87,0,23,0,28.9,0.773,25,0,0,0.95,0.05,Low Risk,Patient_173,2025-04-04 12:44:47.442356,Urine,Insulin Sensitivity,Pending,1570,DOC-WORK-96037,Western Cape
+1,79,60,42,48,43.5,0.678,23,0,0,0.9,0.1,Low Risk,Patient_174,2025-02-10 12:44:47.442356,Tissue,Glucose Test,Rejected,1094,DOC-WORK-68371,Northern Cape
+2,75,64,24,55,29.7,0.37,33,0,0,0.87,0.13,Low Risk,Patient_175,2025-01-24 12:44:47.442356,Blood,Lipid Panel,Paid,1120,DOC-WORK-92203,Northern Cape
+8,179,72,42,130,32.7,0.719,36,1,1,0.05,0.95,High Risk,Patient_176,2025-02-06 12:44:47.442356,Urine,Insulin Sensitivity,Pending,1794,DOC-WORK-66930,Western Cape
+6,85,78,0,0,31.2,0.382,42,0,0,0.85,0.15,Low Risk,Patient_177,2025-02-22 12:44:47.442356,Blood,Lipid Panel,Rejected,1171,DOC-WORK-60935,Western Cape
+0,129,110,46,130,67.1,0.319,26,1,1,0.12,0.88,High Risk,Patient_178,2024-11-01 12:44:47.442356,Plasma,Insulin Sensitivity,Paid,1819,DOC-WORK-47567,Mpumalanga
+5,143,78,0,0,45.0,0.19,47,0,0,0.72,0.28,Low Risk,Patient_179,2025-09-03 12:44:47.442356,Plasma,HbA1c,Paid,1437,DOC-WORK-74215,Northern Cape
+5,130,82,0,0,39.1,0.956,37,1,1,0.21,0.79,High Risk,Patient_180,2024-12-20 12:44:47.442356,Tissue,Lipid Panel,Paid,1120,DOC-WORK-50231,KwaZulu-Natal
+6,87,80,0,0,23.2,0.084,32,0,0,0.94,0.06,Low Risk,Patient_181,2025-07-31 12:44:47.442356,Plasma,HbA1c,Pending,1259,DOC-WORK-30208,Gauteng
+0,119,64,18,92,34.9,0.725,23,0,0,0.77,0.23,Low Risk,Patient_182,2025-02-16 12:44:47.442356,Tissue,HbA1c,Paid,1769,DOC-WORK-10517,Limpopo
+1,0,74,20,23,27.7,0.299,21,0,0,0.98,0.02,Low Risk,Patient_183,2025-05-06 12:44:47.442356,Blood,Lipid Panel,Pending,1311,DOC-WORK-42465,Eastern Cape
+5,73,60,0,0,26.8,0.268,27,0,0,0.98,0.02,Low Risk,Patient_184,2025-03-31 12:44:47.442356,Blood,Glucose Test,Pending,1197,DOC-WORK-89319,Eastern Cape
+4,141,74,0,0,27.6,0.244,40,0,0,0.87,0.13,Low Risk,Patient_185,2025-07-18 12:44:47.442356,Plasma,Insulin Sensitivity,Paid,1314,DOC-WORK-90463,Eastern Cape
+7,194,68,28,0,35.9,0.745,41,1,1,0.06,0.94,High Risk,Patient_186,2025-09-06 12:44:47.442356,Plasma,Lipid Panel,Pending,1467,DOC-WORK-13400,Mpumalanga
+8,181,68,36,495,30.1,0.615,60,1,1,0.09,0.91,High Risk,Patient_187,2024-11-20 12:44:47.442356,Plasma,Glucose Test,Pending,1574,DOC-WORK-15850,Eastern Cape
+1,128,98,41,58,32.0,1.321,33,1,1,0.12,0.88,High Risk,Patient_188,2025-01-02 12:44:47.442356,Urine,Insulin Sensitivity,Paid,1966,DOC-WORK-10719,Limpopo
+8,109,76,39,114,27.9,0.64,31,1,1,0.21,0.79,High Risk,Patient_189,2025-05-25 12:44:47.442356,Blood,Lipid Panel,Pending,1801,DOC-WORK-35391,Limpopo
+5,139,80,35,160,31.6,0.361,25,1,1,0.2,0.8,High Risk,Patient_190,2025-07-20 12:44:47.442356,Plasma,Lipid Panel,Rejected,1474,DOC-WORK-16921,Mpumalanga
+3,111,62,0,0,22.6,0.142,21,0,0,0.99,0.01,Low Risk,Patient_191,2025-06-18 12:44:47.442356,Urine,Insulin Sensitivity,Rejected,1741,DOC-WORK-56929,Limpopo
+9,123,70,44,94,33.1,0.374,40,0,0,0.86,0.14,Low Risk,Patient_192,2025-03-25 12:44:47.442356,Blood,Insulin Sensitivity,Paid,1553,DOC-WORK-50000,Eastern Cape
+7,159,66,0,0,30.4,0.383,36,1,1,0.25,0.75,High Risk,Patient_193,2025-06-12 12:44:47.442356,Tissue,Insulin Sensitivity,Pending,1693,DOC-WORK-84876,North West
+11,135,0,0,0,52.3,0.578,40,1,1,0.38,0.62,High Risk,Patient_194,2025-07-15 12:44:47.442356,Urine,Glucose Test,Paid,1721,DOC-WORK-95345,Northern Cape
+8,85,55,20,0,24.4,0.136,42,0,0,0.97,0.03,Low Risk,Patient_195,2025-06-14 12:44:47.442356,Tissue,Lipid Panel,Pending,1942,DOC-WORK-54645,North West
+5,158,84,41,210,39.4,0.395,29,1,1,0.11,0.89,High Risk,Patient_196,2024-10-21 12:44:47.442356,Urine,Glucose Test,Paid,1302,DOC-WORK-12012,North West
+1,105,58,0,0,24.3,0.187,21,0,0,1.0,0.0,Low Risk,Patient_197,2025-02-13 12:44:47.442356,Blood,HbA1c,Rejected,1968,DOC-WORK-36113,Limpopo
+3,107,62,13,48,22.9,0.678,23,1,1,0.37,0.63,High Risk,Patient_198,2025-06-30 12:44:47.442356,Tissue,Glucose Test,Pending,1407,DOC-WORK-16723,KwaZulu-Natal
+4,109,64,44,99,34.8,0.905,26,1,1,0.23,0.77,High Risk,Patient_199,2025-07-29 12:44:47.442356,Tissue,Glucose Test,Pending,1637,DOC-WORK-35308,Eastern Cape
+4,148,60,27,318,30.9,0.15,29,1,0,0.71,0.29,Low Risk,Patient_200,2025-01-24 12:44:47.442356,Blood,HbA1c,Rejected,1517,DOC-WORK-44291,Western Cape
+0,113,80,16,0,31.0,0.874,21,0,0,0.83,0.17,Low Risk,Patient_201,2025-02-23 12:44:47.442356,Urine,Insulin Sensitivity,Paid,1584,DOC-WORK-30130,Gauteng
+1,138,82,0,0,40.1,0.236,28,0,0,0.87,0.13,Low Risk,Patient_202,2025-07-28 12:44:47.442356,Urine,Lipid Panel,Paid,1060,DOC-WORK-36137,KwaZulu-Natal
+0,108,68,20,0,27.3,0.787,32,0,0,0.81,0.19,Low Risk,Patient_203,2025-01-05 12:44:47.442356,Blood,Lipid Panel,Pending,1227,DOC-WORK-79873,North West
+2,99,70,16,44,20.4,0.235,27,0,0,1.0,0.0,Low Risk,Patient_204,2025-03-21 12:44:47.442356,Tissue,Lipid Panel,Pending,1174,DOC-WORK-11056,Western Cape
+6,103,72,32,190,37.7,0.324,55,0,1,0.47,0.53,High Risk,Patient_205,2025-06-22 12:44:47.442356,Urine,HbA1c,Pending,1113,DOC-WORK-68018,North West
+5,111,72,28,0,23.9,0.407,27,0,0,0.98,0.02,Low Risk,Patient_206,2025-03-18 12:44:47.442356,Blood,Lipid Panel,Rejected,1183,DOC-WORK-58707,Free State
+8,196,76,29,280,37.5,0.605,57,1,1,0.0,1.0,High Risk,Patient_207,2025-02-13 12:44:47.442356,Urine,Lipid Panel,Paid,1949,DOC-WORK-74824,North West
+5,162,104,0,0,37.7,0.151,52,1,1,0.08,0.92,High Risk,Patient_208,2025-03-26 12:44:47.442356,Plasma,Insulin Sensitivity,Paid,1231,DOC-WORK-19193,KwaZulu-Natal
+1,96,64,27,87,33.2,0.289,21,0,0,0.98,0.02,Low Risk,Patient_209,2024-09-19 12:44:47.442356,Blood,Insulin Sensitivity,Rejected,1660,DOC-WORK-41894,North West
+7,184,84,33,0,35.5,0.355,41,1,1,0.21,0.79,High Risk,Patient_210,2025-02-06 12:44:47.442356,Blood,HbA1c,Pending,1909,DOC-WORK-16131,Gauteng
+2,81,60,22,0,27.7,0.29,25,0,0,0.99,0.01,Low Risk,Patient_211,2024-10-20 12:44:47.442356,Urine,Glucose Test,Rejected,1444,DOC-WORK-29135,North West
+0,147,85,54,0,42.8,0.375,24,0,1,0.26,0.74,High Risk,Patient_212,2025-04-14 12:44:47.442356,Blood,HbA1c,Paid,1273,DOC-WORK-77753,Western Cape
+7,179,95,31,0,34.2,0.164,60,0,1,0.18,0.82,High Risk,Patient_213,2025-01-26 12:44:47.442356,Tissue,Insulin Sensitivity,Pending,1816,DOC-WORK-16633,KwaZulu-Natal
+0,140,65,26,130,42.6,0.431,24,1,1,0.47,0.53,High Risk,Patient_214,2025-07-06 12:44:47.442356,Plasma,Lipid Panel,Pending,1052,DOC-WORK-34243,Limpopo
+9,112,82,32,175,34.2,0.26,36,1,1,0.21,0.79,High Risk,Patient_215,2024-11-10 12:44:47.442356,Tissue,Insulin Sensitivity,Rejected,1810,DOC-WORK-31817,Eastern Cape
+12,151,70,40,271,41.8,0.742,38,1,1,0.34,0.66,High Risk,Patient_216,2025-08-05 12:44:47.442356,Blood,Insulin Sensitivity,Rejected,1585,DOC-WORK-61409,Free State
+5,109,62,41,129,35.8,0.514,25,1,1,0.36,0.64,High Risk,Patient_217,2025-07-13 12:44:47.442356,Urine,HbA1c,Paid,1991,DOC-WORK-99783,Free State
+6,125,68,30,120,30.0,0.464,32,0,0,0.86,0.14,Low Risk,Patient_218,2025-08-27 12:44:47.442356,Urine,Glucose Test,Rejected,1245,DOC-WORK-83957,KwaZulu-Natal
+5,85,74,22,0,29.0,1.224,32,1,0,0.71,0.29,Low Risk,Patient_219,2024-11-06 12:44:47.442356,Tissue,HbA1c,Paid,1811,DOC-WORK-23950,Eastern Cape
+5,112,66,0,0,37.8,0.261,41,1,1,0.14,0.86,High Risk,Patient_220,2025-04-12 12:44:47.442356,Blood,Lipid Panel,Rejected,1884,DOC-WORK-66160,Eastern Cape
+0,177,60,29,478,34.6,1.072,21,1,1,0.2,0.8,High Risk,Patient_221,2024-10-31 12:44:47.442356,Blood,Glucose Test,Pending,1928,DOC-WORK-27132,Free State
+2,158,90,0,0,31.6,0.805,66,1,1,0.11,0.89,High Risk,Patient_222,2025-03-12 12:44:47.442356,Urine,Insulin Sensitivity,Rejected,1726,DOC-WORK-68955,North West
+7,119,0,0,0,25.2,0.209,37,0,0,0.87,0.13,Low Risk,Patient_223,2024-12-24 12:44:47.442356,Plasma,Insulin Sensitivity,Pending,1562,DOC-WORK-42483,Northern Cape
+7,142,60,33,190,28.8,0.687,61,0,0,0.86,0.14,Low Risk,Patient_224,2025-08-27 12:44:47.442356,Tissue,Glucose Test,Rejected,1206,DOC-WORK-26017,Gauteng
+1,100,66,15,56,23.6,0.666,26,0,0,0.99,0.01,Low Risk,Patient_225,2025-05-22 12:44:47.442356,Tissue,Lipid Panel,Paid,1628,DOC-WORK-84594,KwaZulu-Natal
+1,87,78,27,32,34.6,0.101,22,0,0,0.99,0.01,Low Risk,Patient_226,2025-06-26 12:44:47.442356,Tissue,Glucose Test,Paid,1026,DOC-WORK-59176,Western Cape
+0,101,76,0,0,35.7,0.198,26,0,0,0.92,0.08,Low Risk,Patient_227,2025-05-17 12:44:47.442356,Plasma,Glucose Test,Rejected,1793,DOC-WORK-60865,KwaZulu-Natal
+3,162,52,38,0,37.2,0.652,24,1,1,0.2,0.8,High Risk,Patient_228,2024-11-05 12:44:47.442356,Blood,Insulin Sensitivity,Pending,1200,DOC-WORK-57211,Limpopo
+4,197,70,39,744,36.7,2.329,31,0,0,0.76,0.24,Low Risk,Patient_229,2025-05-04 12:44:47.442356,Plasma,Lipid Panel,Rejected,1968,DOC-WORK-73488,KwaZulu-Natal
+0,117,80,31,53,45.2,0.089,24,0,0,0.93,0.07,Low Risk,Patient_230,2024-09-27 12:44:47.442356,Urine,Insulin Sensitivity,Rejected,1017,DOC-WORK-81968,Mpumalanga
+4,142,86,0,0,44.0,0.645,22,1,1,0.11,0.89,High Risk,Patient_231,2024-12-07 12:44:47.442356,Plasma,Insulin Sensitivity,Paid,1387,DOC-WORK-23251,Eastern Cape
+6,134,80,37,370,46.2,0.238,46,1,1,0.15,0.85,High Risk,Patient_232,2025-05-24 12:44:47.442356,Urine,Insulin Sensitivity,Rejected,1837,DOC-WORK-82266,North West
+1,79,80,25,37,25.4,0.583,22,0,0,0.99,0.01,Low Risk,Patient_233,2024-11-24 12:44:47.442356,Urine,Insulin Sensitivity,Rejected,1022,DOC-WORK-58684,KwaZulu-Natal
+4,122,68,0,0,35.0,0.394,29,0,0,0.76,0.24,Low Risk,Patient_234,2025-07-24 12:44:47.442356,Plasma,Insulin Sensitivity,Pending,1976,DOC-WORK-46360,Eastern Cape
+3,74,68,28,45,29.7,0.293,23,0,0,0.95,0.05,Low Risk,Patient_235,2025-06-07 12:44:47.442356,Plasma,Lipid Panel,Rejected,1512,DOC-WORK-44930,Eastern Cape
+4,171,72,0,0,43.6,0.479,26,1,1,0.04,0.96,High Risk,Patient_236,2025-02-12 12:44:47.442356,Plasma,Glucose Test,Paid,1622,DOC-WORK-12706,Free State
+7,181,84,21,192,35.9,0.586,51,1,1,0.02,0.98,High Risk,Patient_237,2025-03-18 12:44:47.442356,Tissue,Lipid Panel,Pending,1764,DOC-WORK-19085,KwaZulu-Natal
+0,179,90,27,0,44.1,0.686,23,1,1,0.09,0.91,High Risk,Patient_238,2025-04-24 12:44:47.442356,Tissue,Insulin Sensitivity,Rejected,1147,DOC-WORK-24174,Limpopo
+9,164,84,21,0,30.8,0.831,32,1,1,0.07,0.93,High Risk,Patient_239,2025-06-18 12:44:47.442356,Urine,Glucose Test,Paid,1574,DOC-WORK-77350,KwaZulu-Natal
+0,104,76,0,0,18.4,0.582,27,0,0,0.98,0.02,Low Risk,Patient_240,2024-11-24 12:44:47.442356,Blood,Glucose Test,Paid,1395,DOC-WORK-74329,North West
+1,91,64,24,0,29.2,0.192,21,0,0,0.98,0.02,Low Risk,Patient_241,2025-05-17 12:44:47.442356,Plasma,Glucose Test,Paid,1519,DOC-WORK-27668,Eastern Cape
+4,91,70,32,88,33.1,0.446,22,0,0,0.95,0.05,Low Risk,Patient_242,2025-03-21 12:44:47.443355,Plasma,HbA1c,Pending,1229,DOC-WORK-69640,Northern Cape
+3,139,54,0,0,25.6,0.402,22,1,1,0.31,0.69,High Risk,Patient_243,2025-08-08 12:44:47.443355,Blood,Lipid Panel,Rejected,1171,DOC-WORK-15297,Free State
+6,119,50,22,176,27.1,1.318,33,1,1,0.21,0.79,High Risk,Patient_244,2025-06-12 12:44:47.443355,Tissue,Lipid Panel,Rejected,1680,DOC-WORK-27921,Mpumalanga
+2,146,76,35,194,38.2,0.329,29,0,1,0.35,0.65,High Risk,Patient_245,2025-08-05 12:44:47.443355,Tissue,Glucose Test,Paid,1951,DOC-WORK-83563,Western Cape
+9,184,85,15,0,30.0,1.213,49,1,1,0.08,0.92,High Risk,Patient_246,2025-01-17 12:44:47.443355,Blood,HbA1c,Rejected,1199,DOC-WORK-45117,Western Cape
+10,122,68,0,0,31.2,0.258,41,0,0,0.72,0.28,Low Risk,Patient_247,2025-06-01 12:44:47.443355,Plasma,Insulin Sensitivity,Pending,1985,DOC-WORK-15817,Limpopo
+0,165,90,33,680,52.3,0.427,23,0,0,0.82,0.18,Low Risk,Patient_248,2025-08-24 12:44:47.443355,Plasma,HbA1c,Paid,1619,DOC-WORK-65388,Western Cape
+9,124,70,33,402,35.4,0.282,34,0,0,0.77,0.23,Low Risk,Patient_249,2025-07-07 12:44:47.443355,Urine,Glucose Test,Paid,1624,DOC-WORK-95898,Mpumalanga
+1,111,86,19,0,30.1,0.143,23,0,0,0.96,0.04,Low Risk,Patient_250,2024-11-09 12:44:47.443355,Urine,HbA1c,Rejected,1500,DOC-WORK-96293,Limpopo
+9,106,52,0,0,31.2,0.38,42,0,1,0.38,0.62,High Risk,Patient_251,2024-10-03 12:44:47.443355,Urine,Lipid Panel,Rejected,1663,DOC-WORK-89698,Gauteng
+2,129,84,0,0,28.0,0.284,27,0,0,0.93,0.07,Low Risk,Patient_252,2024-12-24 12:44:47.443355,Plasma,Lipid Panel,Paid,1021,DOC-WORK-91893,Mpumalanga
+2,90,80,14,55,24.4,0.249,24,0,0,1.0,0.0,Low Risk,Patient_253,2025-07-26 12:44:47.443355,Plasma,HbA1c,Paid,1316,DOC-WORK-97053,North West
+0,86,68,32,0,35.8,0.238,25,0,0,0.96,0.04,Low Risk,Patient_254,2025-08-24 12:44:47.443355,Plasma,HbA1c,Paid,1934,DOC-WORK-66116,Mpumalanga
+12,92,62,7,258,27.6,0.926,44,1,0,0.58,0.42,Low Risk,Patient_255,2025-07-09 12:44:47.443355,Plasma,Insulin Sensitivity,Paid,1817,DOC-WORK-81267,Limpopo
+1,113,64,35,0,33.6,0.543,21,1,1,0.27,0.73,High Risk,Patient_256,2025-07-23 12:44:47.443355,Tissue,Lipid Panel,Pending,1874,DOC-WORK-50312,Limpopo
+3,111,56,39,0,30.1,0.557,30,0,0,0.86,0.14,Low Risk,Patient_257,2025-01-11 12:44:47.443355,Blood,HbA1c,Paid,1397,DOC-WORK-87334,KwaZulu-Natal
+2,114,68,22,0,28.7,0.092,25,0,0,0.99,0.01,Low Risk,Patient_258,2024-10-30 12:44:47.443355,Urine,Glucose Test,Rejected,1740,DOC-WORK-75334,Limpopo
+1,193,50,16,375,25.9,0.655,24,0,0,0.79,0.21,Low Risk,Patient_259,2025-04-26 12:44:47.443355,Urine,Glucose Test,Paid,1395,DOC-WORK-64429,Free State
+11,155,76,28,150,33.3,1.353,51,1,1,0.21,0.79,High Risk,Patient_260,2025-03-21 12:44:47.443355,Urine,HbA1c,Pending,1696,DOC-WORK-89216,Free State
+3,191,68,15,130,30.9,0.299,34,0,0,0.76,0.24,Low Risk,Patient_261,2025-04-18 12:44:47.443355,Urine,HbA1c,Rejected,1605,DOC-WORK-57755,KwaZulu-Natal
+3,141,0,0,0,30.0,0.761,27,1,1,0.12,0.88,High Risk,Patient_262,2025-08-25 12:44:47.443355,Blood,Insulin Sensitivity,Pending,1961,DOC-WORK-59326,North West
+4,95,70,32,0,32.1,0.612,24,0,0,0.98,0.02,Low Risk,Patient_263,2024-09-27 12:44:47.443355,Urine,Glucose Test,Pending,1065,DOC-WORK-19801,Free State
+3,142,80,15,0,32.4,0.2,63,0,0,0.75,0.25,Low Risk,Patient_264,2025-06-08 12:44:47.443355,Plasma,Lipid Panel,Pending,1634,DOC-WORK-90014,Eastern Cape
+4,123,62,0,0,32.0,0.226,35,1,1,0.2,0.8,High Risk,Patient_265,2024-10-13 12:44:47.443355,Urine,Insulin Sensitivity,Pending,1184,DOC-WORK-95914,Mpumalanga
+5,96,74,18,67,33.6,0.997,43,0,0,0.57,0.43,Low Risk,Patient_266,2025-08-06 12:44:47.443355,Blood,HbA1c,Pending,1388,DOC-WORK-34048,Gauteng
+0,138,0,0,0,36.3,0.933,25,1,1,0.07,0.93,High Risk,Patient_267,2025-04-29 12:44:47.443355,Tissue,HbA1c,Rejected,1434,DOC-WORK-85971,KwaZulu-Natal
+2,128,64,42,0,40.0,1.101,24,0,0,0.8,0.2,Low Risk,Patient_268,2025-03-19 12:44:47.443355,Plasma,Lipid Panel,Paid,1894,DOC-WORK-74385,KwaZulu-Natal
+0,102,52,0,0,25.1,0.078,21,0,0,0.99,0.01,Low Risk,Patient_269,2024-11-20 12:44:47.443355,Blood,Glucose Test,Pending,1662,DOC-WORK-65981,Mpumalanga
+2,146,0,0,0,27.5,0.24,28,1,1,0.18,0.82,High Risk,Patient_270,2025-06-26 12:44:47.443355,Plasma,Insulin Sensitivity,Paid,1753,DOC-WORK-22384,KwaZulu-Natal
+10,101,86,37,0,45.6,1.136,38,1,1,0.12,0.88,High Risk,Patient_271,2025-08-20 12:44:47.443355,Blood,Insulin Sensitivity,Rejected,1958,DOC-WORK-98087,KwaZulu-Natal
+2,108,62,32,56,25.2,0.128,21,0,0,0.99,0.01,Low Risk,Patient_272,2025-02-06 12:44:47.443355,Blood,Lipid Panel,Paid,1147,DOC-WORK-42001,Gauteng
+3,122,78,0,0,23.0,0.254,40,0,0,0.94,0.06,Low Risk,Patient_273,2025-04-10 12:44:47.443355,Urine,Lipid Panel,Pending,1048,DOC-WORK-81493,North West
+1,71,78,50,45,33.2,0.422,21,0,0,0.98,0.02,Low Risk,Patient_274,2025-07-18 12:44:47.443355,Urine,Lipid Panel,Paid,1562,DOC-WORK-35445,Mpumalanga
+13,106,70,0,0,34.2,0.251,52,0,0,0.79,0.21,Low Risk,Patient_275,2025-02-02 12:44:47.443355,Plasma,Glucose Test,Paid,1804,DOC-WORK-79585,Eastern Cape
+2,100,70,52,57,40.5,0.677,25,0,0,0.82,0.18,Low Risk,Patient_276,2025-03-10 12:44:47.443355,Urine,Lipid Panel,Pending,1770,DOC-WORK-41374,Northern Cape
+7,106,60,24,0,26.5,0.296,29,1,1,0.28,0.72,High Risk,Patient_277,2025-03-04 12:44:47.443355,Urine,Glucose Test,Paid,1889,DOC-WORK-28193,Limpopo
+0,104,64,23,116,27.8,0.454,23,0,0,1.0,0.0,Low Risk,Patient_278,2025-02-25 12:44:47.443355,Urine,Lipid Panel,Rejected,1300,DOC-WORK-81100,Free State
+5,114,74,0,0,24.9,0.744,57,0,0,0.87,0.13,Low Risk,Patient_279,2025-08-02 12:44:47.443355,Tissue,Glucose Test,Pending,1127,DOC-WORK-73380,North West
+2,108,62,10,278,25.3,0.881,22,0,0,0.97,0.03,Low Risk,Patient_280,2024-09-21 12:44:47.443355,Tissue,Lipid Panel,Pending,1824,DOC-WORK-57723,Mpumalanga
+0,146,70,0,0,37.9,0.334,28,1,1,0.19,0.81,High Risk,Patient_281,2025-02-10 12:44:47.443355,Plasma,HbA1c,Paid,1195,DOC-WORK-89447,Mpumalanga
+10,129,76,28,122,35.9,0.28,39,0,1,0.4,0.6,High Risk,Patient_282,2025-04-10 12:44:47.443355,Blood,Glucose Test,Pending,1085,DOC-WORK-79471,Limpopo
+7,133,88,15,155,32.4,0.262,37,0,0,0.82,0.18,Low Risk,Patient_283,2024-11-02 12:44:47.443355,Plasma,Insulin Sensitivity,Pending,1188,DOC-WORK-74505,Western Cape
+7,161,86,0,0,30.4,0.165,47,1,1,0.08,0.92,High Risk,Patient_284,2025-04-30 12:44:47.443355,Urine,HbA1c,Pending,1504,DOC-WORK-56901,North West
+2,108,80,0,0,27.0,0.259,52,1,1,0.29,0.71,High Risk,Patient_285,2024-11-11 12:44:47.443355,Plasma,HbA1c,Rejected,1155,DOC-WORK-92212,KwaZulu-Natal
+7,136,74,26,135,26.0,0.647,51,0,0,0.82,0.18,Low Risk,Patient_286,2024-12-25 12:44:47.443355,Urine,HbA1c,Paid,1202,DOC-WORK-31745,Gauteng
+5,155,84,44,545,38.7,0.619,34,0,0,0.73,0.27,Low Risk,Patient_287,2025-04-05 12:44:47.443355,Blood,Lipid Panel,Pending,1766,DOC-WORK-37007,North West
+1,119,86,39,220,45.6,0.808,29,1,1,0.3,0.7,High Risk,Patient_288,2025-08-15 12:44:47.443355,Plasma,HbA1c,Paid,1178,DOC-WORK-63996,Limpopo
+4,96,56,17,49,20.8,0.34,26,0,0,1.0,0.0,Low Risk,Patient_289,2025-04-12 12:44:47.443355,Plasma,Glucose Test,Paid,1274,DOC-WORK-96448,Eastern Cape
+5,108,72,43,75,36.1,0.263,33,0,0,0.87,0.13,Low Risk,Patient_290,2025-05-29 12:44:47.443355,Blood,Insulin Sensitivity,Pending,1022,DOC-WORK-12731,Gauteng
+0,78,88,29,40,36.9,0.434,21,0,0,0.98,0.02,Low Risk,Patient_291,2025-07-16 12:44:47.443355,Plasma,HbA1c,Paid,1042,DOC-WORK-65035,Eastern Cape
+0,107,62,30,74,36.6,0.757,25,1,1,0.28,0.72,High Risk,Patient_292,2025-04-19 12:44:47.443355,Blood,Lipid Panel,Rejected,1430,DOC-WORK-33903,Mpumalanga
+2,128,78,37,182,43.3,1.224,31,1,1,0.12,0.88,High Risk,Patient_293,2025-05-29 12:44:47.443355,Urine,Insulin Sensitivity,Rejected,1974,DOC-WORK-32427,Free State
+1,128,48,45,194,40.5,0.613,24,1,1,0.23,0.77,High Risk,Patient_294,2024-10-19 12:44:47.443355,Blood,Insulin Sensitivity,Pending,1575,DOC-WORK-38696,Limpopo
+0,161,50,0,0,21.9,0.254,65,0,0,0.79,0.21,Low Risk,Patient_295,2025-03-21 12:44:47.443355,Urine,Insulin Sensitivity,Rejected,1682,DOC-WORK-62151,Western Cape
+6,151,62,31,120,35.5,0.692,28,0,0,0.83,0.17,Low Risk,Patient_296,2024-12-01 12:44:47.443355,Plasma,HbA1c,Paid,1820,DOC-WORK-72241,Western Cape
+2,146,70,38,360,28.0,0.337,29,1,0,0.62,0.38,Low Risk,Patient_297,2025-05-11 12:44:47.443355,Blood,Insulin Sensitivity,Pending,1647,DOC-WORK-88622,KwaZulu-Natal
+0,126,84,29,215,30.7,0.52,24,0,0,0.91,0.09,Low Risk,Patient_298,2025-03-19 12:44:47.443355,Plasma,Lipid Panel,Rejected,1167,DOC-WORK-53986,Limpopo
+14,100,78,25,184,36.6,0.412,46,1,1,0.15,0.85,High Risk,Patient_299,2025-02-23 12:44:47.443355,Blood,Insulin Sensitivity,Pending,1127,DOC-WORK-46165,Limpopo
+8,112,72,0,0,23.6,0.84,58,0,0,0.83,0.17,Low Risk,Patient_300,2025-08-03 12:44:47.443355,Urine,Glucose Test,Rejected,1413,DOC-WORK-18312,Gauteng
+0,167,0,0,0,32.3,0.839,30,1,1,0.18,0.82,High Risk,Patient_301,2025-07-04 12:44:47.443355,Plasma,HbA1c,Rejected,1254,DOC-WORK-26885,Gauteng
+2,144,58,33,135,31.6,0.422,25,1,1,0.22,0.78,High Risk,Patient_302,2024-12-29 12:44:47.443355,Urine,Insulin Sensitivity,Pending,1874,DOC-WORK-65855,Northern Cape
+5,77,82,41,42,35.8,0.156,35,0,0,0.96,0.04,Low Risk,Patient_303,2024-09-24 12:44:47.443355,Urine,Insulin Sensitivity,Rejected,1130,DOC-WORK-41661,Limpopo
+5,115,98,0,0,52.9,0.209,28,1,1,0.29,0.71,High Risk,Patient_304,2024-12-15 12:44:47.443355,Tissue,Insulin Sensitivity,Rejected,1288,DOC-WORK-62219,Mpumalanga
+3,150,76,0,0,21.0,0.207,37,0,0,0.87,0.13,Low Risk,Patient_305,2025-09-05 12:44:47.443355,Urine,Lipid Panel,Rejected,1223,DOC-WORK-92489,Free State
+2,120,76,37,105,39.7,0.215,29,0,0,0.97,0.03,Low Risk,Patient_306,2024-10-12 12:44:47.443355,Plasma,Lipid Panel,Pending,1584,DOC-WORK-97319,Limpopo
+10,161,68,23,132,25.5,0.326,47,1,1,0.13,0.87,High Risk,Patient_307,2024-12-11 12:44:47.443355,Plasma,Glucose Test,Paid,1541,DOC-WORK-57540,Gauteng
+0,137,68,14,148,24.8,0.143,21,0,0,0.96,0.04,Low Risk,Patient_308,2024-12-09 12:44:47.443355,Blood,HbA1c,Rejected,1004,DOC-WORK-73002,Western Cape
+0,128,68,19,180,30.5,1.391,25,1,1,0.3,0.7,High Risk,Patient_309,2025-03-21 12:44:47.443355,Plasma,Insulin Sensitivity,Pending,1596,DOC-WORK-79166,Northern Cape
+2,124,68,28,205,32.9,0.875,30,1,0,0.73,0.27,Low Risk,Patient_310,2024-09-14 12:44:47.443355,Plasma,Insulin Sensitivity,Rejected,1406,DOC-WORK-71603,Western Cape
+6,80,66,30,0,26.2,0.313,41,0,0,0.94,0.06,Low Risk,Patient_311,2025-06-08 12:44:47.443355,Blood,Insulin Sensitivity,Paid,1434,DOC-WORK-98339,KwaZulu-Natal
+0,106,70,37,148,39.4,0.605,22,0,0,0.93,0.07,Low Risk,Patient_312,2024-10-15 12:44:47.443355,Blood,Insulin Sensitivity,Paid,1176,DOC-WORK-63316,Eastern Cape
+2,155,74,17,96,26.6,0.433,27,1,1,0.22,0.78,High Risk,Patient_313,2024-11-07 12:44:47.443355,Tissue,Lipid Panel,Pending,1953,DOC-WORK-10921,Eastern Cape
+3,113,50,10,85,29.5,0.626,25,0,0,0.91,0.09,Low Risk,Patient_314,2025-07-13 12:44:47.443355,Tissue,Lipid Panel,Paid,1832,DOC-WORK-47998,Western Cape
+7,109,80,31,0,35.9,1.127,43,1,1,0.24,0.76,High Risk,Patient_315,2025-09-07 12:44:47.443355,Tissue,Glucose Test,Rejected,1888,DOC-WORK-14121,Gauteng
+2,112,68,22,94,34.1,0.315,26,0,0,0.96,0.04,Low Risk,Patient_316,2025-07-14 12:44:47.443355,Blood,Insulin Sensitivity,Pending,1662,DOC-WORK-99932,Gauteng
+3,99,80,11,64,19.3,0.284,30,0,0,0.97,0.03,Low Risk,Patient_317,2024-10-05 12:44:47.443355,Tissue,Lipid Panel,Rejected,1840,DOC-WORK-43425,KwaZulu-Natal
+3,182,74,0,0,30.5,0.345,29,1,1,0.04,0.96,High Risk,Patient_318,2025-03-20 12:44:47.443355,Blood,Lipid Panel,Paid,1498,DOC-WORK-66380,KwaZulu-Natal
+3,115,66,39,140,38.1,0.15,28,0,0,0.94,0.06,Low Risk,Patient_319,2024-12-17 12:44:47.443355,Plasma,Glucose Test,Paid,1597,DOC-WORK-42150,Gauteng
+6,194,78,0,0,23.5,0.129,59,1,1,0.19,0.81,High Risk,Patient_320,2025-02-13 12:44:47.443355,Blood,HbA1c,Rejected,1586,DOC-WORK-20083,Free State
+4,129,60,12,231,27.5,0.527,31,0,0,0.87,0.13,Low Risk,Patient_321,2024-10-20 12:44:47.443355,Urine,HbA1c,Rejected,1811,DOC-WORK-78832,Gauteng
+3,112,74,30,0,31.6,0.197,25,1,1,0.31,0.69,High Risk,Patient_322,2024-10-02 12:44:47.443355,Plasma,HbA1c,Paid,1670,DOC-WORK-86548,Gauteng
+0,124,70,20,0,27.4,0.254,36,1,1,0.28,0.72,High Risk,Patient_323,2024-12-09 12:44:47.443355,Tissue,Lipid Panel,Rejected,1724,DOC-WORK-20042,Eastern Cape
+13,152,90,33,29,26.8,0.731,43,1,1,0.2,0.8,High Risk,Patient_324,2025-05-13 12:44:47.443355,Urine,Glucose Test,Paid,1533,DOC-WORK-28713,Mpumalanga
+2,112,75,32,0,35.7,0.148,21,0,0,0.68,0.32,Low Risk,Patient_325,2025-06-24 12:44:47.443355,Plasma,Insulin Sensitivity,Pending,1661,DOC-WORK-95093,Western Cape
+1,157,72,21,168,25.6,0.123,24,0,0,0.88,0.12,Low Risk,Patient_326,2024-10-17 12:44:47.443355,Plasma,HbA1c,Paid,1418,DOC-WORK-97575,North West
+1,122,64,32,156,35.1,0.692,30,1,1,0.25,0.75,High Risk,Patient_327,2025-04-07 12:44:47.443355,Plasma,HbA1c,Rejected,1983,DOC-WORK-55806,North West
+10,179,70,0,0,35.1,0.2,37,0,0,0.73,0.27,Low Risk,Patient_328,2025-05-27 12:44:47.443355,Urine,Glucose Test,Pending,1073,DOC-WORK-57015,KwaZulu-Natal
+2,102,86,36,120,45.5,0.127,23,1,0,0.89,0.11,Low Risk,Patient_329,2025-05-14 12:44:47.443355,Urine,Lipid Panel,Pending,1816,DOC-WORK-55749,Northern Cape
+6,105,70,32,68,30.8,0.122,37,0,0,0.84,0.16,Low Risk,Patient_330,2024-09-24 12:44:47.443355,Blood,Insulin Sensitivity,Paid,1214,DOC-WORK-58271,KwaZulu-Natal
+8,118,72,19,0,23.1,1.476,46,0,0,0.91,0.09,Low Risk,Patient_331,2024-12-27 12:44:47.443355,Tissue,Insulin Sensitivity,Rejected,1966,DOC-WORK-82033,Western Cape
+2,87,58,16,52,32.7,0.166,25,0,0,0.96,0.04,Low Risk,Patient_332,2024-09-19 12:44:47.443355,Blood,HbA1c,Rejected,1447,DOC-WORK-52918,Limpopo
+1,180,0,0,0,43.3,0.282,41,1,1,0.1,0.9,High Risk,Patient_333,2025-02-10 12:44:47.443355,Tissue,HbA1c,Pending,1480,DOC-WORK-71728,North West
+12,106,80,0,0,23.6,0.137,44,0,0,0.94,0.06,Low Risk,Patient_334,2025-07-18 12:44:47.443355,Blood,Insulin Sensitivity,Paid,1988,DOC-WORK-95337,North West
+1,95,60,18,58,23.9,0.26,22,0,0,1.0,0.0,Low Risk,Patient_335,2025-03-09 12:44:47.443355,Urine,Glucose Test,Paid,1265,DOC-WORK-26690,North West
+0,165,76,43,255,47.9,0.259,26,0,0,0.75,0.25,Low Risk,Patient_336,2025-04-05 12:44:47.443355,Plasma,HbA1c,Rejected,1675,DOC-WORK-75084,Gauteng
+0,117,0,0,0,33.8,0.932,44,0,1,0.27,0.73,High Risk,Patient_337,2025-08-06 12:44:47.443355,Plasma,Glucose Test,Pending,1064,DOC-WORK-34664,Free State
+5,115,76,0,0,31.2,0.343,44,1,1,0.13,0.87,High Risk,Patient_338,2025-02-06 12:44:47.443355,Plasma,Glucose Test,Rejected,1419,DOC-WORK-65870,Gauteng
+9,152,78,34,171,34.2,0.893,33,1,1,0.24,0.76,High Risk,Patient_339,2025-07-18 12:44:47.443355,Blood,HbA1c,Pending,1104,DOC-WORK-38007,Western Cape
+7,178,84,0,0,39.9,0.331,41,1,1,0.08,0.92,High Risk,Patient_340,2024-12-05 12:44:47.443355,Tissue,Glucose Test,Pending,1603,DOC-WORK-77645,Gauteng
+1,130,70,13,105,25.9,0.472,22,0,0,0.93,0.07,Low Risk,Patient_341,2025-04-18 12:44:47.443355,Blood,Lipid Panel,Pending,1733,DOC-WORK-87553,Limpopo
+1,95,74,21,73,25.9,0.673,36,0,0,0.97,0.03,Low Risk,Patient_342,2025-02-07 12:44:47.443355,Blood,Insulin Sensitivity,Paid,1895,DOC-WORK-77976,Western Cape
+1,0,68,35,0,32.0,0.389,22,0,0,0.96,0.04,Low Risk,Patient_343,2025-07-23 12:44:47.443355,Urine,HbA1c,Paid,1009,DOC-WORK-22029,Limpopo
+5,122,86,0,0,34.7,0.29,33,0,0,0.89,0.11,Low Risk,Patient_344,2024-12-13 12:44:47.443355,Tissue,HbA1c,Rejected,1128,DOC-WORK-79353,Western Cape
+8,95,72,0,0,36.8,0.485,57,0,0,0.66,0.34,Low Risk,Patient_345,2025-08-07 12:44:47.443355,Blood,Lipid Panel,Paid,1707,DOC-WORK-63157,KwaZulu-Natal
+8,126,88,36,108,38.5,0.349,49,0,0,0.77,0.23,Low Risk,Patient_346,2024-09-25 12:44:47.443355,Tissue,Insulin Sensitivity,Pending,1437,DOC-WORK-32962,Limpopo
+1,139,46,19,83,28.7,0.654,22,0,0,0.85,0.15,Low Risk,Patient_347,2024-10-25 12:44:47.443355,Plasma,HbA1c,Pending,1815,DOC-WORK-36551,Mpumalanga
+3,116,0,0,0,23.5,0.187,23,0,0,0.98,0.02,Low Risk,Patient_348,2025-08-16 12:44:47.443355,Tissue,Insulin Sensitivity,Pending,1436,DOC-WORK-30246,North West
+3,99,62,19,74,21.8,0.279,26,0,0,1.0,0.0,Low Risk,Patient_349,2024-11-26 12:44:47.443355,Tissue,Lipid Panel,Paid,1740,DOC-WORK-97580,Gauteng
+5,0,80,32,0,41.0,0.346,37,1,1,0.25,0.75,High Risk,Patient_350,2025-05-23 12:44:47.443355,Blood,Lipid Panel,Pending,1098,DOC-WORK-79762,KwaZulu-Natal
+4,92,80,0,0,42.2,0.237,29,0,0,0.76,0.24,Low Risk,Patient_351,2024-12-22 12:44:47.443355,Blood,Glucose Test,Pending,1371,DOC-WORK-83531,Limpopo
+4,137,84,0,0,31.2,0.252,30,0,0,0.82,0.18,Low Risk,Patient_352,2025-08-24 12:44:47.443355,Plasma,Lipid Panel,Pending,1035,DOC-WORK-49786,Gauteng
+3,61,82,28,0,34.4,0.243,46,0,0,0.92,0.08,Low Risk,Patient_353,2025-08-27 12:44:47.443355,Plasma,Glucose Test,Rejected,1616,DOC-WORK-93988,Mpumalanga
+1,90,62,12,43,27.2,0.58,24,0,0,0.99,0.01,Low Risk,Patient_354,2024-11-02 12:44:47.443355,Blood,Glucose Test,Paid,1995,DOC-WORK-90694,Eastern Cape
+3,90,78,0,0,42.7,0.559,21,0,0,0.87,0.13,Low Risk,Patient_355,2024-11-17 12:44:47.443355,Tissue,Glucose Test,Rejected,1915,DOC-WORK-82387,North West
+9,165,88,0,0,30.4,0.302,49,1,1,0.21,0.79,High Risk,Patient_356,2025-06-07 12:44:47.443355,Plasma,Insulin Sensitivity,Pending,1609,DOC-WORK-60715,KwaZulu-Natal
+1,125,50,40,167,33.3,0.962,28,1,0,0.59,0.41,Low Risk,Patient_357,2025-06-28 12:44:47.443355,Plasma,Glucose Test,Paid,1737,DOC-WORK-19457,Free State
+13,129,0,30,0,39.9,0.569,44,1,1,0.12,0.88,High Risk,Patient_358,2025-03-28 12:44:47.443355,Urine,HbA1c,Paid,1533,DOC-WORK-61808,Eastern Cape
+12,88,74,40,54,35.3,0.378,48,0,0,0.87,0.13,Low Risk,Patient_359,2025-07-06 12:44:47.443355,Blood,Insulin Sensitivity,Paid,1286,DOC-WORK-68350,Northern Cape
+1,196,76,36,249,36.5,0.875,29,1,1,0.1,0.9,High Risk,Patient_360,2025-08-23 12:44:47.443355,Plasma,Lipid Panel,Pending,1722,DOC-WORK-58653,Northern Cape
+5,189,64,33,325,31.2,0.583,29,1,1,0.1,0.9,High Risk,Patient_361,2024-12-20 12:44:47.443355,Tissue,Lipid Panel,Pending,1106,DOC-WORK-87401,Free State
+5,158,70,0,0,29.8,0.207,63,0,1,0.42,0.58,High Risk,Patient_362,2024-11-26 12:44:47.443355,Tissue,Lipid Panel,Paid,1003,DOC-WORK-29355,Limpopo
+5,103,108,37,0,39.2,0.305,65,0,1,0.48,0.52,High Risk,Patient_363,2024-09-13 12:44:47.443355,Urine,Lipid Panel,Rejected,1414,DOC-WORK-74444,Northern Cape
+4,146,78,0,0,38.5,0.52,67,1,1,0.35,0.65,High Risk,Patient_364,2025-08-09 12:44:47.443355,Blood,Insulin Sensitivity,Paid,1374,DOC-WORK-93257,Western Cape
+4,147,74,25,293,34.9,0.385,30,0,0,0.76,0.24,Low Risk,Patient_365,2024-11-20 12:44:47.443355,Urine,Lipid Panel,Pending,1336,DOC-WORK-40693,Northern Cape
+5,99,54,28,83,34.0,0.499,30,0,0,0.98,0.02,Low Risk,Patient_366,2025-05-11 12:44:47.443355,Blood,HbA1c,Paid,1711,DOC-WORK-98688,Gauteng
+6,124,72,0,0,27.6,0.368,29,1,1,0.28,0.72,High Risk,Patient_367,2025-03-19 12:44:47.443355,Plasma,Insulin Sensitivity,Paid,1479,DOC-WORK-96559,Western Cape
+0,101,64,17,0,21.0,0.252,21,0,0,1.0,0.0,Low Risk,Patient_368,2024-11-13 12:44:47.443355,Tissue,HbA1c,Rejected,1559,DOC-WORK-80970,Eastern Cape
+3,81,86,16,66,27.5,0.306,22,0,0,1.0,0.0,Low Risk,Patient_369,2024-10-23 12:44:47.443355,Blood,HbA1c,Pending,1381,DOC-WORK-76088,Northern Cape
+1,133,102,28,140,32.8,0.234,45,1,1,0.19,0.81,High Risk,Patient_370,2025-07-06 12:44:47.443355,Urine,HbA1c,Paid,1608,DOC-WORK-25370,Mpumalanga
+3,173,82,48,465,38.4,2.137,25,1,1,0.14,0.86,High Risk,Patient_371,2025-02-14 12:44:47.443355,Urine,Lipid Panel,Pending,1834,DOC-WORK-39984,Mpumalanga
+0,118,64,23,89,0.0,1.731,21,0,0,0.91,0.09,Low Risk,Patient_372,2025-06-18 12:44:47.443355,Blood,Lipid Panel,Pending,1127,DOC-WORK-19981,KwaZulu-Natal
+0,84,64,22,66,35.8,0.545,21,0,0,0.95,0.05,Low Risk,Patient_373,2024-10-09 12:44:47.443355,Tissue,HbA1c,Paid,1100,DOC-WORK-55244,Western Cape
+2,105,58,40,94,34.9,0.225,25,0,0,0.98,0.02,Low Risk,Patient_374,2025-02-18 12:44:47.443355,Tissue,Insulin Sensitivity,Rejected,1134,DOC-WORK-57941,Western Cape
+2,122,52,43,158,36.2,0.816,28,0,0,0.78,0.22,Low Risk,Patient_375,2025-08-05 12:44:47.443355,Tissue,Lipid Panel,Rejected,1917,DOC-WORK-90917,Northern Cape
+12,140,82,43,325,39.2,0.528,58,1,1,0.29,0.71,High Risk,Patient_376,2025-02-13 12:44:47.443355,Urine,HbA1c,Rejected,1750,DOC-WORK-72200,Free State
+0,98,82,15,84,25.2,0.299,22,0,0,1.0,0.0,Low Risk,Patient_377,2025-09-04 12:44:47.443355,Blood,Lipid Panel,Pending,1888,DOC-WORK-69062,Western Cape
+1,87,60,37,75,37.2,0.509,22,0,0,0.92,0.08,Low Risk,Patient_378,2025-08-13 12:44:47.443355,Tissue,Insulin Sensitivity,Rejected,1672,DOC-WORK-73488,Gauteng
+4,156,75,0,0,48.3,0.238,32,1,1,0.16,0.84,High Risk,Patient_379,2025-07-18 12:44:47.443355,Blood,HbA1c,Pending,1684,DOC-WORK-75718,Eastern Cape
+0,93,100,39,72,43.4,1.021,35,0,0,0.81,0.19,Low Risk,Patient_380,2025-08-11 12:44:47.443355,Urine,Insulin Sensitivity,Rejected,1820,DOC-WORK-81105,Western Cape
+1,107,72,30,82,30.8,0.821,24,0,0,0.92,0.08,Low Risk,Patient_381,2024-11-16 12:44:47.443355,Urine,HbA1c,Paid,1234,DOC-WORK-36150,Gauteng
+0,105,68,22,0,20.0,0.236,22,0,0,1.0,0.0,Low Risk,Patient_382,2025-06-12 12:44:47.443355,Blood,HbA1c,Pending,1847,DOC-WORK-67909,Free State
+1,109,60,8,182,25.4,0.947,21,0,0,0.94,0.06,Low Risk,Patient_383,2025-04-04 12:44:47.443355,Tissue,Insulin Sensitivity,Paid,1729,DOC-WORK-71931,Gauteng
+1,90,62,18,59,25.1,1.268,25,0,0,0.89,0.11,Low Risk,Patient_384,2025-01-28 12:44:47.443355,Tissue,Glucose Test,Pending,1222,DOC-WORK-48047,Mpumalanga
+1,125,70,24,110,24.3,0.221,25,0,0,0.99,0.01,Low Risk,Patient_385,2025-06-13 12:44:47.443355,Plasma,Insulin Sensitivity,Pending,1071,DOC-WORK-79797,Limpopo
+1,119,54,13,50,22.3,0.205,24,0,0,0.99,0.01,Low Risk,Patient_386,2025-01-13 12:44:47.443355,Urine,Glucose Test,Paid,1910,DOC-WORK-43033,Mpumalanga
+5,116,74,29,0,32.3,0.66,35,1,1,0.17,0.83,High Risk,Patient_387,2025-08-25 12:44:47.443355,Blood,Insulin Sensitivity,Rejected,1555,DOC-WORK-37141,North West
+8,105,100,36,0,43.3,0.239,45,1,1,0.27,0.73,High Risk,Patient_388,2025-04-07 12:44:47.443355,Tissue,Lipid Panel,Rejected,1086,DOC-WORK-53886,Free State
+5,144,82,26,285,32.0,0.452,58,1,1,0.17,0.83,High Risk,Patient_389,2025-02-01 12:44:47.443355,Blood,Lipid Panel,Paid,1903,DOC-WORK-46292,KwaZulu-Natal
+3,100,68,23,81,31.6,0.949,28,0,0,0.85,0.15,Low Risk,Patient_390,2024-12-15 12:44:47.443355,Urine,HbA1c,Paid,1854,DOC-WORK-36660,KwaZulu-Natal
+1,100,66,29,196,32.0,0.444,42,0,0,0.82,0.18,Low Risk,Patient_391,2025-03-15 12:44:47.443355,Tissue,Lipid Panel,Pending,1352,DOC-WORK-30284,Northern Cape
+5,166,76,0,0,45.7,0.34,27,1,1,0.06,0.94,High Risk,Patient_392,2025-02-09 12:44:47.443355,Plasma,Glucose Test,Rejected,1900,DOC-WORK-60700,Western Cape
+1,131,64,14,415,23.7,0.389,21,0,0,0.97,0.03,Low Risk,Patient_393,2024-09-25 12:44:47.443355,Tissue,Insulin Sensitivity,Paid,1611,DOC-WORK-54441,Gauteng
+4,116,72,12,87,22.1,0.463,37,0,0,0.96,0.04,Low Risk,Patient_394,2025-04-25 12:44:47.443355,Plasma,HbA1c,Pending,1539,DOC-WORK-18106,Free State
+4,158,78,0,0,32.9,0.803,31,1,1,0.14,0.86,High Risk,Patient_395,2025-08-27 12:44:47.443355,Urine,Insulin Sensitivity,Paid,1860,DOC-WORK-96045,North West
+2,127,58,24,275,27.7,1.6,25,0,0,0.95,0.05,Low Risk,Patient_396,2025-05-13 12:44:47.443355,Plasma,HbA1c,Rejected,1230,DOC-WORK-79220,KwaZulu-Natal
+3,96,56,34,115,24.7,0.944,39,0,0,0.87,0.13,Low Risk,Patient_397,2025-07-06 12:44:47.443355,Blood,Lipid Panel,Rejected,1432,DOC-WORK-77478,Eastern Cape
+0,131,66,40,0,34.3,0.196,22,1,1,0.28,0.72,High Risk,Patient_398,2024-12-31 12:44:47.443355,Blood,Glucose Test,Paid,1228,DOC-WORK-73106,Eastern Cape
+3,82,70,0,0,21.1,0.389,25,0,0,0.99,0.01,Low Risk,Patient_399,2024-10-06 12:44:47.443355,Blood,Glucose Test,Paid,1233,DOC-WORK-81915,Mpumalanga
+3,193,70,31,0,34.9,0.241,25,1,1,0.11,0.89,High Risk,Patient_400,2025-08-23 12:44:47.443355,Plasma,Lipid Panel,Pending,1202,DOC-WORK-23743,KwaZulu-Natal
+4,95,64,0,0,32.0,0.161,31,1,1,0.28,0.72,High Risk,Patient_401,2025-05-23 12:44:47.443355,Plasma,Lipid Panel,Pending,1623,DOC-WORK-47127,North West
+6,137,61,0,0,24.2,0.151,55,0,0,0.8,0.2,Low Risk,Patient_402,2025-01-01 12:44:47.443355,Tissue,Insulin Sensitivity,Pending,1386,DOC-WORK-76123,Eastern Cape
+5,136,84,41,88,35.0,0.286,35,1,1,0.25,0.75,High Risk,Patient_403,2025-05-31 12:44:47.443355,Tissue,HbA1c,Rejected,1198,DOC-WORK-21815,Western Cape
+9,72,78,25,0,31.6,0.28,38,0,0,0.96,0.04,Low Risk,Patient_404,2025-07-10 12:44:47.443355,Urine,Insulin Sensitivity,Paid,1140,DOC-WORK-82612,Gauteng
+5,168,64,0,0,32.9,0.135,41,1,1,0.17,0.83,High Risk,Patient_405,2025-05-24 12:44:47.443355,Blood,Lipid Panel,Pending,1923,DOC-WORK-40116,Free State
+2,123,48,32,165,42.1,0.52,26,0,0,0.65,0.35,Low Risk,Patient_406,2024-11-19 12:44:47.443355,Plasma,Glucose Test,Pending,1766,DOC-WORK-28828,Free State
+4,115,72,0,0,28.9,0.376,46,1,1,0.2,0.8,High Risk,Patient_407,2025-06-16 12:44:47.443355,Plasma,Insulin Sensitivity,Paid,1369,DOC-WORK-89314,Western Cape
+0,101,62,0,0,21.9,0.336,25,0,0,1.0,0.0,Low Risk,Patient_408,2025-06-27 12:44:47.443355,Blood,Glucose Test,Paid,1856,DOC-WORK-28538,North West
+8,197,74,0,0,25.9,1.191,39,1,1,0.29,0.71,High Risk,Patient_409,2025-01-12 12:44:47.443355,Plasma,HbA1c,Rejected,1213,DOC-WORK-74881,Eastern Cape
+1,172,68,49,579,42.4,0.702,28,1,1,0.34,0.66,High Risk,Patient_410,2025-06-13 12:44:47.443355,Urine,Glucose Test,Pending,1263,DOC-WORK-51411,Free State
+6,102,90,39,0,35.7,0.674,28,0,0,0.81,0.19,Low Risk,Patient_411,2025-08-30 12:44:47.443355,Urine,Insulin Sensitivity,Paid,1250,DOC-WORK-13973,Eastern Cape
+1,112,72,30,176,34.4,0.528,25,0,0,0.73,0.27,Low Risk,Patient_412,2025-07-15 12:44:47.443355,Tissue,Glucose Test,Pending,1014,DOC-WORK-88475,Western Cape
+1,143,84,23,310,42.4,1.076,22,0,0,0.85,0.15,Low Risk,Patient_413,2024-10-09 12:44:47.443355,Blood,Insulin Sensitivity,Pending,1726,DOC-WORK-81643,Limpopo
+1,143,74,22,61,26.2,0.256,21,0,0,0.97,0.03,Low Risk,Patient_414,2025-03-06 12:44:47.443355,Blood,Glucose Test,Rejected,1664,DOC-WORK-91448,KwaZulu-Natal
+0,138,60,35,167,34.6,0.534,21,1,1,0.16,0.84,High Risk,Patient_415,2025-07-26 12:44:47.443355,Urine,HbA1c,Pending,1466,DOC-WORK-38714,Limpopo
+3,173,84,33,474,35.7,0.258,22,1,1,0.12,0.88,High Risk,Patient_416,2024-09-12 12:44:47.443355,Urine,HbA1c,Paid,1645,DOC-WORK-46462,KwaZulu-Natal
+1,97,68,21,0,27.2,1.095,22,0,0,0.93,0.07,Low Risk,Patient_417,2024-12-12 12:44:47.443355,Blood,Glucose Test,Rejected,1207,DOC-WORK-64888,Western Cape
+4,144,82,32,0,38.5,0.554,37,1,1,0.1,0.9,High Risk,Patient_418,2024-12-28 12:44:47.443355,Tissue,Lipid Panel,Rejected,1480,DOC-WORK-54905,Eastern Cape
+1,83,68,0,0,18.2,0.624,27,0,0,1.0,0.0,Low Risk,Patient_419,2025-09-05 12:44:47.443355,Tissue,Glucose Test,Pending,1572,DOC-WORK-85818,Free State
+3,129,64,29,115,26.4,0.219,28,1,1,0.3,0.7,High Risk,Patient_420,2024-12-18 12:44:47.443355,Tissue,Glucose Test,Paid,1953,DOC-WORK-72211,North West
+1,119,88,41,170,45.3,0.507,26,0,0,0.86,0.14,Low Risk,Patient_421,2025-04-14 12:44:47.443355,Blood,HbA1c,Pending,1474,DOC-WORK-56848,KwaZulu-Natal
+2,94,68,18,76,26.0,0.561,21,0,0,1.0,0.0,Low Risk,Patient_422,2025-08-09 12:44:47.443355,Plasma,HbA1c,Rejected,1466,DOC-WORK-92733,Eastern Cape
+0,102,64,46,78,40.6,0.496,21,0,0,0.97,0.03,Low Risk,Patient_423,2025-09-03 12:44:47.443355,Tissue,Lipid Panel,Paid,1562,DOC-WORK-61726,Eastern Cape
+2,115,64,22,0,30.8,0.421,21,0,0,0.89,0.11,Low Risk,Patient_424,2024-09-16 12:44:47.443355,Urine,Glucose Test,Paid,1437,DOC-WORK-58757,Northern Cape
+8,151,78,32,210,42.9,0.516,36,1,1,0.1,0.9,High Risk,Patient_425,2024-12-30 12:44:47.443355,Plasma,HbA1c,Rejected,1474,DOC-WORK-43349,North West
+4,184,78,39,277,37.0,0.264,31,1,1,0.26,0.74,High Risk,Patient_426,2024-09-24 12:44:47.443355,Blood,Lipid Panel,Pending,1008,DOC-WORK-58829,Mpumalanga
+0,94,0,0,0,0.0,0.256,25,0,0,1.0,0.0,Low Risk,Patient_427,2025-07-08 12:44:47.443355,Urine,Glucose Test,Paid,1863,DOC-WORK-61363,Western Cape
+1,181,64,30,180,34.1,0.328,38,1,1,0.04,0.96,High Risk,Patient_428,2024-11-12 12:44:47.443355,Tissue,Glucose Test,Paid,1235,DOC-WORK-69025,Mpumalanga
+0,135,94,46,145,40.6,0.284,26,0,1,0.4,0.6,High Risk,Patient_429,2024-11-25 12:44:47.443355,Blood,Insulin Sensitivity,Pending,1179,DOC-WORK-62025,KwaZulu-Natal
+1,95,82,25,180,35.0,0.233,43,1,1,0.28,0.72,High Risk,Patient_430,2025-07-06 12:44:47.443355,Plasma,HbA1c,Pending,1479,DOC-WORK-71435,Free State
+2,99,0,0,0,22.2,0.108,23,0,0,0.99,0.01,Low Risk,Patient_431,2025-03-28 12:44:47.443355,Blood,Insulin Sensitivity,Paid,1327,DOC-WORK-51435,Limpopo
+3,89,74,16,85,30.4,0.551,38,0,0,0.8,0.2,Low Risk,Patient_432,2025-09-01 12:44:47.443355,Plasma,Glucose Test,Rejected,1657,DOC-WORK-94506,KwaZulu-Natal
+1,80,74,11,60,30.0,0.527,22,0,0,0.99,0.01,Low Risk,Patient_433,2025-07-14 12:44:47.443355,Tissue,Insulin Sensitivity,Paid,1439,DOC-WORK-88368,Western Cape
+2,139,75,0,0,25.6,0.167,29,0,0,0.7,0.3,Low Risk,Patient_434,2024-12-28 12:44:47.443355,Tissue,Insulin Sensitivity,Paid,1020,DOC-WORK-40501,Limpopo
+1,90,68,8,0,24.5,1.138,36,0,0,0.95,0.05,Low Risk,Patient_435,2024-12-13 12:44:47.443355,Blood,HbA1c,Rejected,1961,DOC-WORK-58700,KwaZulu-Natal
+0,141,0,0,0,42.4,0.205,29,1,1,0.15,0.85,High Risk,Patient_436,2024-11-09 12:44:47.443355,Urine,Glucose Test,Rejected,1702,DOC-WORK-11580,Western Cape
+12,140,85,33,0,37.4,0.244,41,0,0,0.8,0.2,Low Risk,Patient_437,2025-03-31 12:44:47.443355,Urine,Lipid Panel,Paid,1225,DOC-WORK-21086,Northern Cape
+5,147,75,0,0,29.9,0.434,28,0,0,0.8,0.2,Low Risk,Patient_438,2024-12-11 12:44:47.443355,Blood,Glucose Test,Pending,1772,DOC-WORK-54420,Mpumalanga
+1,97,70,15,0,18.2,0.147,21,0,0,1.0,0.0,Low Risk,Patient_439,2025-06-19 12:44:47.443355,Urine,HbA1c,Rejected,1595,DOC-WORK-36102,Free State
+6,107,88,0,0,36.8,0.727,31,0,0,0.78,0.22,Low Risk,Patient_440,2024-10-20 12:44:47.443355,Tissue,Insulin Sensitivity,Paid,1954,DOC-WORK-49335,Mpumalanga
+0,189,104,25,0,34.3,0.435,41,1,1,0.05,0.95,High Risk,Patient_441,2025-07-31 12:44:47.443355,Tissue,Lipid Panel,Pending,1194,DOC-WORK-35722,Free State
+2,83,66,23,50,32.2,0.497,22,0,0,0.99,0.01,Low Risk,Patient_442,2025-07-11 12:44:47.443355,Blood,Insulin Sensitivity,Pending,1607,DOC-WORK-36470,Northern Cape
+4,117,64,27,120,33.2,0.23,24,0,0,0.96,0.04,Low Risk,Patient_443,2024-10-25 12:44:47.443355,Plasma,Glucose Test,Pending,1124,DOC-WORK-54148,Western Cape
+8,108,70,0,0,30.5,0.955,33,1,1,0.11,0.89,High Risk,Patient_444,2025-04-24 12:44:47.443355,Blood,Glucose Test,Rejected,1844,DOC-WORK-89932,Eastern Cape
+4,117,62,12,0,29.7,0.38,30,1,1,0.3,0.7,High Risk,Patient_445,2025-05-28 12:44:47.443355,Tissue,HbA1c,Pending,1329,DOC-WORK-73603,KwaZulu-Natal
+0,180,78,63,14,59.4,2.42,25,1,1,0.09,0.91,High Risk,Patient_446,2025-03-24 12:44:47.443355,Urine,HbA1c,Paid,1539,DOC-WORK-94110,Mpumalanga
+1,100,72,12,70,25.3,0.658,28,0,0,0.98,0.02,Low Risk,Patient_447,2024-10-30 12:44:47.443355,Urine,HbA1c,Rejected,1303,DOC-WORK-41522,Free State
+0,95,80,45,92,36.5,0.33,26,0,0,0.96,0.04,Low Risk,Patient_448,2024-09-14 12:44:47.443355,Urine,Insulin Sensitivity,Paid,1075,DOC-WORK-76628,KwaZulu-Natal
+0,104,64,37,64,33.6,0.51,22,1,0,0.94,0.06,Low Risk,Patient_449,2025-07-25 12:44:47.443355,Blood,Lipid Panel,Paid,1890,DOC-WORK-40311,Northern Cape
+0,120,74,18,63,30.5,0.285,26,0,0,0.95,0.05,Low Risk,Patient_450,2025-07-20 12:44:47.443355,Blood,Lipid Panel,Pending,1810,DOC-WORK-67886,KwaZulu-Natal
+1,82,64,13,95,21.2,0.415,23,0,0,1.0,0.0,Low Risk,Patient_451,2025-04-30 12:44:47.443355,Blood,Insulin Sensitivity,Pending,1768,DOC-WORK-50973,Free State
+2,134,70,0,0,28.9,0.542,23,1,0,0.79,0.21,Low Risk,Patient_452,2024-10-01 12:44:47.443355,Urine,HbA1c,Pending,1011,DOC-WORK-33322,Gauteng
+0,91,68,32,210,39.9,0.381,25,0,0,0.91,0.09,Low Risk,Patient_453,2024-09-29 12:44:47.443355,Blood,Lipid Panel,Pending,1416,DOC-WORK-34902,KwaZulu-Natal
+2,119,0,0,0,19.6,0.832,72,0,0,0.89,0.11,Low Risk,Patient_454,2025-08-26 12:44:47.443355,Tissue,Lipid Panel,Pending,1471,DOC-WORK-94449,Western Cape
+2,100,54,28,105,37.8,0.498,24,0,0,0.96,0.04,Low Risk,Patient_455,2024-11-26 12:44:47.443355,Plasma,HbA1c,Rejected,1682,DOC-WORK-31699,KwaZulu-Natal
+14,175,62,30,0,33.6,0.212,38,1,1,0.12,0.88,High Risk,Patient_456,2025-02-01 12:44:47.443355,Urine,Glucose Test,Pending,1534,DOC-WORK-58793,KwaZulu-Natal
+1,135,54,0,0,26.7,0.687,62,0,0,0.58,0.42,Low Risk,Patient_457,2024-10-14 12:44:47.443355,Plasma,HbA1c,Pending,1994,DOC-WORK-11317,Limpopo
+5,86,68,28,71,30.2,0.364,24,0,0,0.96,0.04,Low Risk,Patient_458,2025-02-21 12:44:47.443355,Plasma,HbA1c,Paid,1298,DOC-WORK-57011,KwaZulu-Natal
+10,148,84,48,237,37.6,1.001,51,1,1,0.12,0.88,High Risk,Patient_459,2024-09-16 12:44:47.443355,Tissue,Glucose Test,Pending,1659,DOC-WORK-38038,KwaZulu-Natal
+9,134,74,33,60,25.9,0.46,81,0,0,0.95,0.05,Low Risk,Patient_460,2025-04-20 12:44:47.443355,Plasma,Lipid Panel,Pending,1963,DOC-WORK-29295,Gauteng
+9,120,72,22,56,20.8,0.733,48,0,0,0.9,0.1,Low Risk,Patient_461,2025-05-17 12:44:47.443355,Tissue,Glucose Test,Rejected,1638,DOC-WORK-56626,Northern Cape
+1,71,62,0,0,21.8,0.416,26,0,0,1.0,0.0,Low Risk,Patient_462,2024-10-18 12:44:47.443355,Tissue,Glucose Test,Pending,1588,DOC-WORK-98389,Mpumalanga
+8,74,70,40,49,35.3,0.705,39,0,0,0.71,0.29,Low Risk,Patient_463,2025-06-10 12:44:47.443355,Plasma,Insulin Sensitivity,Rejected,1220,DOC-WORK-56048,Western Cape
+5,88,78,30,0,27.6,0.258,37,0,0,0.93,0.07,Low Risk,Patient_464,2025-02-17 12:44:47.443355,Urine,Glucose Test,Rejected,1159,DOC-WORK-27338,Eastern Cape
+10,115,98,0,0,24.0,1.022,34,0,0,0.86,0.14,Low Risk,Patient_465,2024-09-24 12:44:47.443355,Urine,Insulin Sensitivity,Pending,1744,DOC-WORK-14928,Northern Cape
+0,124,56,13,105,21.8,0.452,21,0,0,0.98,0.02,Low Risk,Patient_466,2025-05-06 12:44:47.443355,Urine,Glucose Test,Pending,1396,DOC-WORK-16962,Free State
+0,74,52,10,36,27.8,0.269,22,0,0,1.0,0.0,Low Risk,Patient_467,2024-10-09 12:44:47.443355,Tissue,HbA1c,Rejected,1848,DOC-WORK-50840,KwaZulu-Natal
+0,97,64,36,100,36.8,0.6,25,0,0,0.92,0.08,Low Risk,Patient_468,2025-05-21 12:44:47.443355,Tissue,HbA1c,Pending,1692,DOC-WORK-41122,Limpopo
+8,120,0,0,0,30.0,0.183,38,1,1,0.48,0.52,High Risk,Patient_469,2024-09-16 12:44:47.443355,Urine,Insulin Sensitivity,Pending,1799,DOC-WORK-16736,KwaZulu-Natal
+6,154,78,41,140,46.1,0.571,27,0,0,0.7,0.3,Low Risk,Patient_470,2025-07-14 12:44:47.443355,Plasma,Insulin Sensitivity,Rejected,1210,DOC-WORK-50128,Eastern Cape
+1,144,82,40,0,41.3,0.607,28,0,1,0.37,0.63,High Risk,Patient_471,2025-01-27 12:44:47.443355,Blood,Insulin Sensitivity,Paid,1833,DOC-WORK-83251,Free State
+0,137,70,38,0,33.2,0.17,22,0,0,0.87,0.13,Low Risk,Patient_472,2024-12-22 12:44:47.443355,Plasma,Lipid Panel,Paid,1221,DOC-WORK-74654,Limpopo
+0,119,66,27,0,38.8,0.259,22,0,0,0.92,0.08,Low Risk,Patient_473,2025-06-27 12:44:47.443355,Tissue,Glucose Test,Rejected,1309,DOC-WORK-41786,Northern Cape
+7,136,90,0,0,29.9,0.21,50,0,0,0.61,0.39,Low Risk,Patient_474,2025-05-03 12:44:47.443355,Plasma,HbA1c,Pending,1419,DOC-WORK-81232,Mpumalanga
+4,114,64,0,0,28.9,0.126,24,0,0,0.95,0.05,Low Risk,Patient_475,2025-02-21 12:44:47.443355,Tissue,Lipid Panel,Paid,1883,DOC-WORK-68131,Mpumalanga
+0,137,84,27,0,27.3,0.231,59,0,0,0.79,0.21,Low Risk,Patient_476,2025-03-30 12:44:47.443355,Plasma,Lipid Panel,Paid,1878,DOC-WORK-54748,Mpumalanga
+2,105,80,45,191,33.7,0.711,29,1,1,0.33,0.67,High Risk,Patient_477,2025-07-12 12:44:47.443355,Plasma,Glucose Test,Paid,1485,DOC-WORK-69591,Eastern Cape
+7,114,76,17,110,23.8,0.466,31,0,0,0.91,0.09,Low Risk,Patient_478,2025-01-16 12:44:47.443355,Urine,Glucose Test,Rejected,1419,DOC-WORK-85519,Free State
+8,126,74,38,75,25.9,0.162,39,0,0,0.93,0.07,Low Risk,Patient_479,2025-04-09 12:44:47.443355,Plasma,Glucose Test,Paid,1975,DOC-WORK-57669,Eastern Cape
+4,132,86,31,0,28.0,0.419,63,0,0,0.83,0.17,Low Risk,Patient_480,2025-01-20 12:44:47.443355,Urine,Lipid Panel,Rejected,1920,DOC-WORK-77397,Limpopo
+3,158,70,30,328,35.5,0.344,35,1,1,0.06,0.94,High Risk,Patient_481,2025-04-09 12:44:47.443355,Urine,HbA1c,Pending,1934,DOC-WORK-27520,Eastern Cape
+0,123,88,37,0,35.2,0.197,29,0,0,0.94,0.06,Low Risk,Patient_482,2025-02-24 12:44:47.443355,Blood,Insulin Sensitivity,Rejected,1382,DOC-WORK-48195,Limpopo
+4,85,58,22,49,27.8,0.306,28,0,0,0.92,0.08,Low Risk,Patient_483,2024-12-02 12:44:47.443355,Plasma,Glucose Test,Rejected,1844,DOC-WORK-50882,North West
+0,84,82,31,125,38.2,0.233,23,0,0,0.87,0.13,Low Risk,Patient_484,2025-06-14 12:44:47.443355,Blood,Lipid Panel,Paid,1216,DOC-WORK-93995,KwaZulu-Natal
+0,145,0,0,0,44.2,0.63,31,1,1,0.08,0.92,High Risk,Patient_485,2025-02-15 12:44:47.443355,Blood,Glucose Test,Pending,1002,DOC-WORK-23553,KwaZulu-Natal
+0,135,68,42,250,42.3,0.365,24,1,1,0.26,0.74,High Risk,Patient_486,2025-08-13 12:44:47.443355,Plasma,HbA1c,Pending,1877,DOC-WORK-85694,KwaZulu-Natal
+1,139,62,41,480,40.7,0.536,21,0,0,0.52,0.48,Low Risk,Patient_487,2025-03-02 12:44:47.443355,Blood,Insulin Sensitivity,Paid,1688,DOC-WORK-38006,Northern Cape
+0,173,78,32,265,46.5,1.159,58,0,1,0.09,0.91,High Risk,Patient_488,2025-06-20 12:44:47.443355,Blood,HbA1c,Paid,1887,DOC-WORK-83903,North West
+4,99,72,17,0,25.6,0.294,28,0,0,0.98,0.02,Low Risk,Patient_489,2025-01-21 12:44:47.443355,Blood,Glucose Test,Rejected,1012,DOC-WORK-20634,KwaZulu-Natal
+8,194,80,0,0,26.1,0.551,67,0,0,0.77,0.23,Low Risk,Patient_490,2025-06-13 12:44:47.443355,Urine,Insulin Sensitivity,Pending,1106,DOC-WORK-57511,North West
+2,83,65,28,66,36.8,0.629,24,0,0,0.92,0.08,Low Risk,Patient_491,2025-06-07 12:44:47.443355,Plasma,Lipid Panel,Pending,1376,DOC-WORK-42764,Limpopo
+2,89,90,30,0,33.5,0.292,42,0,0,0.95,0.05,Low Risk,Patient_492,2024-09-27 12:44:47.443355,Urine,Glucose Test,Paid,1269,DOC-WORK-48387,Gauteng
+4,99,68,38,0,32.8,0.145,33,0,0,0.93,0.07,Low Risk,Patient_493,2025-01-23 12:44:47.443355,Plasma,Glucose Test,Paid,1735,DOC-WORK-66872,Limpopo
+4,125,70,18,122,28.9,1.144,45,1,1,0.12,0.88,High Risk,Patient_494,2025-07-04 12:44:47.443355,Blood,Insulin Sensitivity,Paid,1459,DOC-WORK-31367,Mpumalanga
+3,80,0,0,0,0.0,0.174,22,0,0,0.97,0.03,Low Risk,Patient_495,2025-07-15 12:44:47.443355,Plasma,Glucose Test,Rejected,1759,DOC-WORK-55693,Gauteng
+6,166,74,0,0,26.6,0.304,66,0,0,0.8,0.2,Low Risk,Patient_496,2025-03-01 12:44:47.443355,Tissue,Lipid Panel,Rejected,1264,DOC-WORK-29683,North West
+5,110,68,0,0,26.0,0.292,30,0,0,0.99,0.01,Low Risk,Patient_497,2024-10-20 12:44:47.443355,Urine,Glucose Test,Rejected,1763,DOC-WORK-64696,Northern Cape
+2,81,72,15,76,30.1,0.547,25,0,0,0.98,0.02,Low Risk,Patient_498,2025-06-10 12:44:47.443355,Urine,Glucose Test,Paid,1094,DOC-WORK-77600,North West
+7,195,70,33,145,25.1,0.163,55,1,1,0.05,0.95,High Risk,Patient_499,2024-11-15 12:44:47.443355,Blood,Lipid Panel,Paid,1002,DOC-WORK-35400,Northern Cape
+6,154,74,32,193,29.3,0.839,39,0,0,0.76,0.24,Low Risk,Patient_500,2025-06-05 12:44:47.443355,Blood,HbA1c,Paid,1789,DOC-WORK-71286,Limpopo
+2,117,90,19,71,25.2,0.313,21,0,0,1.0,0.0,Low Risk,Patient_501,2025-07-14 12:44:47.443355,Tissue,Glucose Test,Rejected,1284,DOC-WORK-91832,Free State
+3,84,72,32,0,37.2,0.267,28,0,0,0.87,0.13,Low Risk,Patient_502,2025-04-15 12:44:47.443355,Tissue,Insulin Sensitivity,Pending,1358,DOC-WORK-92053,Eastern Cape
+6,0,68,41,0,39.0,0.727,41,1,1,0.19,0.81,High Risk,Patient_503,2025-08-21 12:44:47.443355,Tissue,HbA1c,Pending,1190,DOC-WORK-28525,Eastern Cape
+7,94,64,25,79,33.3,0.738,41,0,0,0.86,0.14,Low Risk,Patient_504,2025-09-02 12:44:47.443355,Blood,Insulin Sensitivity,Paid,1357,DOC-WORK-22424,Free State
+3,96,78,39,0,37.3,0.238,40,0,0,0.89,0.11,Low Risk,Patient_505,2025-04-01 12:44:47.443355,Plasma,HbA1c,Pending,1053,DOC-WORK-31832,KwaZulu-Natal
+10,75,82,0,0,33.3,0.263,38,0,0,0.93,0.07,Low Risk,Patient_506,2024-09-12 12:44:47.443355,Urine,Insulin Sensitivity,Pending,1307,DOC-WORK-68902,Western Cape
+0,180,90,26,90,36.5,0.314,35,1,1,0.11,0.89,High Risk,Patient_507,2025-02-14 12:44:47.443355,Plasma,HbA1c,Paid,1480,DOC-WORK-66372,Mpumalanga
+1,130,60,23,170,28.6,0.692,21,0,0,0.94,0.06,Low Risk,Patient_508,2024-12-20 12:44:47.443355,Plasma,Insulin Sensitivity,Paid,1348,DOC-WORK-49827,Mpumalanga
+2,84,50,23,76,30.4,0.968,21,0,0,0.95,0.05,Low Risk,Patient_509,2025-03-31 12:44:47.444351,Blood,Lipid Panel,Rejected,1347,DOC-WORK-30543,Free State
+8,120,78,0,0,25.0,0.409,64,0,0,0.96,0.04,Low Risk,Patient_510,2025-01-09 12:44:47.444351,Plasma,Lipid Panel,Paid,1914,DOC-WORK-86135,Northern Cape
+12,84,72,31,0,29.7,0.297,46,1,1,0.31,0.69,High Risk,Patient_511,2025-05-10 12:44:47.444351,Urine,Insulin Sensitivity,Pending,1466,DOC-WORK-73824,KwaZulu-Natal
+0,139,62,17,210,22.1,0.207,21,0,0,0.91,0.09,Low Risk,Patient_512,2025-08-13 12:44:47.444351,Blood,HbA1c,Paid,1578,DOC-WORK-40667,North West
+9,91,68,0,0,24.2,0.2,58,0,0,0.84,0.16,Low Risk,Patient_513,2025-05-14 12:44:47.444351,Tissue,HbA1c,Paid,1712,DOC-WORK-66565,Free State
+2,91,62,0,0,27.3,0.525,22,0,0,0.93,0.07,Low Risk,Patient_514,2025-03-03 12:44:47.444351,Plasma,Insulin Sensitivity,Pending,1032,DOC-WORK-74682,Northern Cape
+3,99,54,19,86,25.6,0.154,24,0,0,0.98,0.02,Low Risk,Patient_515,2025-06-12 12:44:47.444351,Urine,HbA1c,Paid,1761,DOC-WORK-64871,Northern Cape
+3,163,70,18,105,31.6,0.268,28,1,1,0.19,0.81,High Risk,Patient_516,2025-02-11 12:44:47.444351,Plasma,Lipid Panel,Rejected,1852,DOC-WORK-64704,Free State
+9,145,88,34,165,30.3,0.771,53,1,1,0.21,0.79,High Risk,Patient_517,2025-02-18 12:44:47.444351,Tissue,Insulin Sensitivity,Pending,1136,DOC-WORK-72455,Mpumalanga
+7,125,86,0,0,37.6,0.304,51,0,0,0.91,0.09,Low Risk,Patient_518,2025-09-02 12:44:47.444351,Tissue,Insulin Sensitivity,Pending,1067,DOC-WORK-22141,North West
+13,76,60,0,0,32.8,0.18,41,0,0,0.91,0.09,Low Risk,Patient_519,2025-02-20 12:44:47.444351,Tissue,Lipid Panel,Pending,1703,DOC-WORK-99962,KwaZulu-Natal
+6,129,90,7,326,19.6,0.582,60,0,0,0.82,0.18,Low Risk,Patient_520,2024-09-21 12:44:47.444351,Blood,HbA1c,Pending,1862,DOC-WORK-16931,Free State
+2,68,70,32,66,25.0,0.187,25,0,0,0.97,0.03,Low Risk,Patient_521,2025-01-29 12:44:47.444351,Urine,Glucose Test,Paid,1413,DOC-WORK-84169,KwaZulu-Natal
+3,124,80,33,130,33.2,0.305,26,0,0,0.89,0.11,Low Risk,Patient_522,2024-12-07 12:44:47.444351,Urine,Lipid Panel,Pending,1103,DOC-WORK-13818,KwaZulu-Natal
+6,114,0,0,0,0.0,0.189,26,0,0,0.95,0.05,Low Risk,Patient_523,2025-01-13 12:44:47.444351,Tissue,Glucose Test,Paid,1065,DOC-WORK-53675,Mpumalanga
+9,130,70,0,0,34.2,0.652,45,1,1,0.09,0.91,High Risk,Patient_524,2025-02-08 12:44:47.444351,Urine,Glucose Test,Rejected,1557,DOC-WORK-44054,KwaZulu-Natal
+3,125,58,0,0,31.6,0.151,24,0,0,0.8,0.2,Low Risk,Patient_525,2024-11-24 12:44:47.444351,Blood,Insulin Sensitivity,Rejected,1744,DOC-WORK-94444,KwaZulu-Natal
+3,87,60,18,0,21.8,0.444,21,0,0,1.0,0.0,Low Risk,Patient_526,2024-11-20 12:44:47.444351,Tissue,HbA1c,Paid,1437,DOC-WORK-13669,Western Cape
+1,97,64,19,82,18.2,0.299,21,0,0,1.0,0.0,Low Risk,Patient_527,2024-10-17 12:44:47.444351,Plasma,Lipid Panel,Rejected,1367,DOC-WORK-10154,North West
+3,116,74,15,105,26.3,0.107,24,0,0,0.99,0.01,Low Risk,Patient_528,2025-02-01 12:44:47.444351,Blood,HbA1c,Rejected,1961,DOC-WORK-74845,North West
+0,117,66,31,188,30.8,0.493,22,0,0,0.92,0.08,Low Risk,Patient_529,2025-02-06 12:44:47.444351,Urine,HbA1c,Pending,1158,DOC-WORK-55829,Northern Cape
+0,111,65,0,0,24.6,0.66,31,0,0,0.98,0.02,Low Risk,Patient_530,2025-01-29 12:44:47.444351,Urine,HbA1c,Rejected,1388,DOC-WORK-20779,Limpopo
+2,122,60,18,106,29.8,0.717,22,0,0,0.96,0.04,Low Risk,Patient_531,2025-07-01 12:44:47.444351,Plasma,Glucose Test,Paid,1240,DOC-WORK-41900,Gauteng
+0,107,76,0,0,45.3,0.686,24,0,0,0.83,0.17,Low Risk,Patient_532,2025-02-28 12:44:47.444351,Tissue,Lipid Panel,Paid,1134,DOC-WORK-67469,Western Cape
+1,86,66,52,65,41.3,0.917,29,0,0,0.87,0.13,Low Risk,Patient_533,2024-10-30 12:44:47.444351,Blood,Lipid Panel,Paid,1461,DOC-WORK-82976,Eastern Cape
+6,91,0,0,0,29.8,0.501,31,0,0,0.87,0.13,Low Risk,Patient_534,2024-12-25 12:44:47.444351,Urine,HbA1c,Rejected,1250,DOC-WORK-84527,Western Cape
+1,77,56,30,56,33.3,1.251,24,0,0,0.79,0.21,Low Risk,Patient_535,2025-07-06 12:44:47.444351,Blood,HbA1c,Rejected,1954,DOC-WORK-90194,Northern Cape
+4,132,0,0,0,32.9,0.302,23,1,1,0.22,0.78,High Risk,Patient_536,2025-02-21 12:44:47.444351,Plasma,Glucose Test,Paid,1732,DOC-WORK-21323,North West
+0,105,90,0,0,29.6,0.197,46,0,0,0.87,0.13,Low Risk,Patient_537,2025-05-23 12:44:47.444351,Urine,Glucose Test,Pending,1697,DOC-WORK-97214,Mpumalanga
+0,57,60,0,0,21.7,0.735,67,0,0,0.94,0.06,Low Risk,Patient_538,2025-02-19 12:44:47.444351,Urine,HbA1c,Rejected,1085,DOC-WORK-41645,Free State
+0,127,80,37,210,36.3,0.804,23,0,0,0.89,0.11,Low Risk,Patient_539,2025-04-25 12:44:47.444351,Tissue,Lipid Panel,Pending,1023,DOC-WORK-16902,Mpumalanga
+3,129,92,49,155,36.4,0.968,32,1,1,0.12,0.88,High Risk,Patient_540,2025-01-02 12:44:47.444351,Tissue,Lipid Panel,Pending,1385,DOC-WORK-70503,North West
+8,100,74,40,215,39.4,0.661,43,1,1,0.2,0.8,High Risk,Patient_541,2024-10-17 12:44:47.444351,Urine,Glucose Test,Rejected,1490,DOC-WORK-38236,KwaZulu-Natal
+3,128,72,25,190,32.4,0.549,27,1,1,0.23,0.77,High Risk,Patient_542,2025-06-13 12:44:47.444351,Blood,Glucose Test,Rejected,1574,DOC-WORK-85921,North West
+10,90,85,32,0,34.9,0.825,56,1,1,0.23,0.77,High Risk,Patient_543,2025-04-01 12:44:47.444351,Blood,HbA1c,Paid,1605,DOC-WORK-70857,North West
+4,84,90,23,56,39.5,0.159,25,0,0,0.92,0.08,Low Risk,Patient_544,2024-11-15 12:44:47.444351,Tissue,Lipid Panel,Pending,1584,DOC-WORK-28161,Mpumalanga
+1,88,78,29,76,32.0,0.365,29,0,0,0.95,0.05,Low Risk,Patient_545,2025-08-05 12:44:47.444351,Plasma,Glucose Test,Paid,1871,DOC-WORK-13675,KwaZulu-Natal
+8,186,90,35,225,34.5,0.423,37,1,1,0.02,0.98,High Risk,Patient_546,2025-06-24 12:44:47.444351,Blood,Lipid Panel,Pending,1707,DOC-WORK-87403,Free State
+5,187,76,27,207,43.6,1.034,53,1,1,0.04,0.96,High Risk,Patient_547,2025-01-24 12:44:47.444351,Tissue,Lipid Panel,Paid,1603,DOC-WORK-69993,North West
+4,131,68,21,166,33.1,0.16,28,0,0,0.85,0.15,Low Risk,Patient_548,2025-08-08 12:44:47.444351,Tissue,Insulin Sensitivity,Pending,1545,DOC-WORK-54775,Western Cape
+1,164,82,43,67,32.8,0.341,50,0,1,0.21,0.79,High Risk,Patient_549,2025-02-20 12:44:47.444351,Blood,Insulin Sensitivity,Pending,1978,DOC-WORK-72134,Gauteng
+4,189,110,31,0,28.5,0.68,37,0,1,0.3,0.7,High Risk,Patient_550,2025-05-08 12:44:47.444351,Blood,Lipid Panel,Pending,1832,DOC-WORK-43156,Free State
+1,116,70,28,0,27.4,0.204,21,0,0,0.96,0.04,Low Risk,Patient_551,2025-04-06 12:44:47.444351,Tissue,HbA1c,Pending,1310,DOC-WORK-97729,Northern Cape
+3,84,68,30,106,31.9,0.591,25,0,0,0.94,0.06,Low Risk,Patient_552,2025-02-27 12:44:47.444351,Urine,Lipid Panel,Pending,1219,DOC-WORK-91421,KwaZulu-Natal
+6,114,88,0,0,27.8,0.247,66,0,0,0.87,0.13,Low Risk,Patient_553,2025-02-02 12:44:47.444351,Tissue,HbA1c,Rejected,1407,DOC-WORK-22441,Limpopo
+1,88,62,24,44,29.9,0.422,23,0,0,1.0,0.0,Low Risk,Patient_554,2025-07-18 12:44:47.444351,Urine,HbA1c,Pending,1470,DOC-WORK-74594,Mpumalanga
+1,84,64,23,115,36.9,0.471,28,0,0,0.96,0.04,Low Risk,Patient_555,2024-12-08 12:44:47.444351,Plasma,Insulin Sensitivity,Pending,1594,DOC-WORK-32737,Gauteng
+7,124,70,33,215,25.5,0.161,37,0,0,0.89,0.11,Low Risk,Patient_556,2024-10-11 12:44:47.444351,Plasma,Lipid Panel,Paid,1364,DOC-WORK-31710,Limpopo
+1,97,70,40,0,38.1,0.218,30,0,0,0.91,0.09,Low Risk,Patient_557,2025-02-24 12:44:47.444351,Blood,Glucose Test,Rejected,1596,DOC-WORK-45525,Mpumalanga
+8,110,76,0,0,27.8,0.237,58,0,0,0.87,0.13,Low Risk,Patient_558,2024-09-19 12:44:47.444351,Tissue,Lipid Panel,Pending,1991,DOC-WORK-10893,Mpumalanga
+11,103,68,40,0,46.2,0.126,42,0,0,0.77,0.23,Low Risk,Patient_559,2025-02-25 12:44:47.444351,Plasma,Glucose Test,Paid,1171,DOC-WORK-66747,Gauteng
+11,85,74,0,0,30.1,0.3,35,0,0,0.91,0.09,Low Risk,Patient_560,2024-12-06 12:44:47.444351,Tissue,Glucose Test,Paid,1192,DOC-WORK-41128,Mpumalanga
+6,125,76,0,0,33.8,0.121,54,1,1,0.15,0.85,High Risk,Patient_561,2024-09-24 12:44:47.444351,Blood,HbA1c,Rejected,1953,DOC-WORK-54989,North West
+0,198,66,32,274,41.3,0.502,28,1,1,0.07,0.93,High Risk,Patient_562,2025-08-01 12:44:47.444351,Tissue,Lipid Panel,Rejected,1462,DOC-WORK-66576,Eastern Cape
+1,87,68,34,77,37.6,0.401,24,0,0,0.99,0.01,Low Risk,Patient_563,2025-08-16 12:44:47.444351,Plasma,HbA1c,Paid,1174,DOC-WORK-19040,Limpopo
+6,99,60,19,54,26.9,0.497,32,0,0,0.88,0.12,Low Risk,Patient_564,2025-09-06 12:44:47.444351,Urine,Insulin Sensitivity,Paid,1180,DOC-WORK-93767,Northern Cape
+0,91,80,0,0,32.4,0.601,27,0,0,0.9,0.1,Low Risk,Patient_565,2024-10-12 12:44:47.444351,Plasma,Insulin Sensitivity,Paid,1801,DOC-WORK-26213,Northern Cape
+2,95,54,14,88,26.1,0.748,22,0,0,0.97,0.03,Low Risk,Patient_566,2025-08-31 12:44:47.444351,Blood,HbA1c,Pending,1302,DOC-WORK-24036,Limpopo
+1,99,72,30,18,38.6,0.412,21,0,0,0.96,0.04,Low Risk,Patient_567,2025-04-17 12:44:47.444351,Plasma,Lipid Panel,Paid,1229,DOC-WORK-17337,Northern Cape
+6,92,62,32,126,32.0,0.085,46,0,0,0.89,0.11,Low Risk,Patient_568,2025-08-20 12:44:47.444351,Blood,Lipid Panel,Rejected,1855,DOC-WORK-54185,North West
+4,154,72,29,126,31.3,0.338,37,0,1,0.38,0.62,High Risk,Patient_569,2025-05-19 12:44:47.444351,Urine,Lipid Panel,Rejected,1261,DOC-WORK-37401,Eastern Cape
+0,121,66,30,165,34.3,0.203,33,1,1,0.26,0.74,High Risk,Patient_570,2025-08-29 12:44:47.444351,Tissue,HbA1c,Rejected,1752,DOC-WORK-53729,Limpopo
+3,78,70,0,0,32.5,0.27,39,0,0,0.87,0.13,Low Risk,Patient_571,2025-01-26 12:44:47.444351,Blood,HbA1c,Pending,1574,DOC-WORK-38200,Northern Cape
+2,130,96,0,0,22.6,0.268,21,0,0,0.98,0.02,Low Risk,Patient_572,2024-11-23 12:44:47.444351,Blood,Insulin Sensitivity,Rejected,1941,DOC-WORK-51438,Eastern Cape
+3,111,58,31,44,29.5,0.43,22,0,0,0.99,0.01,Low Risk,Patient_573,2025-07-03 12:44:47.444351,Urine,HbA1c,Paid,1581,DOC-WORK-95588,Limpopo
+2,98,60,17,120,34.7,0.198,22,0,0,0.99,0.01,Low Risk,Patient_574,2025-01-11 12:44:47.444351,Urine,Glucose Test,Pending,1511,DOC-WORK-40476,North West
+1,143,86,30,330,30.1,0.892,23,0,0,0.88,0.12,Low Risk,Patient_575,2024-12-17 12:44:47.444351,Plasma,Lipid Panel,Pending,1541,DOC-WORK-11349,Free State
+1,119,44,47,63,35.5,0.28,25,0,0,0.9,0.1,Low Risk,Patient_576,2025-08-30 12:44:47.444351,Plasma,Lipid Panel,Pending,1254,DOC-WORK-72076,North West
+6,108,44,20,130,24.0,0.813,35,0,0,0.86,0.14,Low Risk,Patient_577,2025-02-09 12:44:47.444351,Tissue,Glucose Test,Rejected,1442,DOC-WORK-73495,North West
+2,118,80,0,0,42.9,0.693,21,1,1,0.18,0.82,High Risk,Patient_578,2025-08-17 12:44:47.444351,Urine,HbA1c,Paid,1077,DOC-WORK-42707,Limpopo
+10,133,68,0,0,27.0,0.245,36,0,0,0.85,0.15,Low Risk,Patient_579,2024-10-06 12:44:47.444351,Blood,Glucose Test,Pending,1804,DOC-WORK-31096,Limpopo
+2,197,70,99,0,34.7,0.575,62,1,1,0.23,0.77,High Risk,Patient_580,2024-10-21 12:44:47.444351,Blood,HbA1c,Rejected,1419,DOC-WORK-16405,Northern Cape
+0,151,90,46,0,42.1,0.371,21,1,1,0.12,0.88,High Risk,Patient_581,2025-05-26 12:44:47.444351,Tissue,HbA1c,Paid,1988,DOC-WORK-58289,Mpumalanga
+6,109,60,27,0,25.0,0.206,27,0,0,0.94,0.06,Low Risk,Patient_582,2025-01-30 12:44:47.444351,Blood,HbA1c,Rejected,1179,DOC-WORK-20516,Free State
+12,121,78,17,0,26.5,0.259,62,0,0,0.82,0.18,Low Risk,Patient_583,2025-01-03 12:44:47.444351,Urine,Lipid Panel,Paid,1918,DOC-WORK-97441,Eastern Cape
+8,100,76,0,0,38.7,0.19,42,0,0,0.82,0.18,Low Risk,Patient_584,2025-09-10 12:44:47.444351,Urine,HbA1c,Paid,1023,DOC-WORK-31069,Free State
+8,124,76,24,600,28.7,0.687,52,1,1,0.22,0.78,High Risk,Patient_585,2025-09-02 12:44:47.444351,Tissue,HbA1c,Paid,1762,DOC-WORK-82087,KwaZulu-Natal
+1,93,56,11,0,22.5,0.417,22,0,0,1.0,0.0,Low Risk,Patient_586,2024-12-08 12:44:47.444351,Blood,Insulin Sensitivity,Paid,1570,DOC-WORK-65730,North West
+8,143,66,0,0,34.9,0.129,41,1,1,0.24,0.76,High Risk,Patient_587,2024-11-23 12:44:47.444351,Plasma,HbA1c,Pending,1012,DOC-WORK-64017,Northern Cape
+6,103,66,0,0,24.3,0.249,29,0,0,0.91,0.09,Low Risk,Patient_588,2024-12-17 12:44:47.444351,Plasma,Lipid Panel,Paid,1442,DOC-WORK-37794,Western Cape
+3,176,86,27,156,33.3,1.154,52,1,1,0.01,0.99,High Risk,Patient_589,2025-07-15 12:44:47.444351,Plasma,Glucose Test,Paid,1429,DOC-WORK-70936,North West
+0,73,0,0,0,21.1,0.342,25,0,0,1.0,0.0,Low Risk,Patient_590,2025-08-09 12:44:47.444351,Blood,HbA1c,Pending,1772,DOC-WORK-54951,Western Cape
+11,111,84,40,0,46.8,0.925,45,1,1,0.11,0.89,High Risk,Patient_591,2025-04-19 12:44:47.444351,Plasma,Lipid Panel,Rejected,1550,DOC-WORK-43047,Mpumalanga
+2,112,78,50,140,39.4,0.175,24,0,0,0.98,0.02,Low Risk,Patient_592,2025-03-23 12:44:47.444351,Tissue,HbA1c,Paid,1622,DOC-WORK-93924,Mpumalanga
+3,132,80,0,0,34.4,0.402,44,1,1,0.25,0.75,High Risk,Patient_593,2025-06-03 12:44:47.444351,Plasma,Lipid Panel,Rejected,1808,DOC-WORK-42060,Northern Cape
+2,82,52,22,115,28.5,1.699,25,0,0,0.99,0.01,Low Risk,Patient_594,2024-10-27 12:44:47.444351,Blood,HbA1c,Rejected,1929,DOC-WORK-68179,Northern Cape
+6,123,72,45,230,33.6,0.733,34,0,0,0.74,0.26,Low Risk,Patient_595,2025-03-30 12:44:47.444351,Urine,HbA1c,Pending,1951,DOC-WORK-45856,Northern Cape
+0,188,82,14,185,32.0,0.682,22,1,1,0.16,0.84,High Risk,Patient_596,2025-01-12 12:44:47.444351,Plasma,HbA1c,Rejected,1452,DOC-WORK-23418,Limpopo
+0,67,76,0,0,45.3,0.194,46,0,0,0.85,0.15,Low Risk,Patient_597,2025-03-05 12:44:47.444351,Blood,HbA1c,Pending,1269,DOC-WORK-75730,Northern Cape
+1,89,24,19,25,27.8,0.559,21,0,0,1.0,0.0,Low Risk,Patient_598,2025-05-19 12:44:47.444351,Blood,Lipid Panel,Rejected,1781,DOC-WORK-91651,Gauteng
+1,173,74,0,0,36.8,0.088,38,1,1,0.08,0.92,High Risk,Patient_599,2025-04-08 12:44:47.444351,Urine,Insulin Sensitivity,Pending,1193,DOC-WORK-76346,Limpopo
+1,109,38,18,120,23.1,0.407,26,0,0,0.98,0.02,Low Risk,Patient_600,2024-11-08 12:44:47.444351,Tissue,HbA1c,Pending,1178,DOC-WORK-99450,Gauteng
+1,108,88,19,0,27.1,0.4,24,0,0,0.97,0.03,Low Risk,Patient_601,2024-09-18 12:44:47.444351,Blood,HbA1c,Rejected,1687,DOC-WORK-87235,Eastern Cape
+6,96,0,0,0,23.7,0.19,28,0,0,0.99,0.01,Low Risk,Patient_602,2024-12-03 12:44:47.444351,Urine,Lipid Panel,Rejected,1542,DOC-WORK-97409,KwaZulu-Natal
+1,124,74,36,0,27.8,0.1,30,0,0,0.89,0.11,Low Risk,Patient_603,2025-02-09 12:44:47.444351,Plasma,HbA1c,Rejected,1901,DOC-WORK-66723,KwaZulu-Natal
+7,150,78,29,126,35.2,0.692,54,1,1,0.19,0.81,High Risk,Patient_604,2024-11-26 12:44:47.444351,Tissue,Lipid Panel,Paid,1422,DOC-WORK-69607,Mpumalanga
+4,183,0,0,0,28.4,0.212,36,1,1,0.47,0.53,High Risk,Patient_605,2024-12-28 12:44:47.444351,Plasma,Lipid Panel,Pending,1890,DOC-WORK-71916,Mpumalanga
+1,124,60,32,0,35.8,0.514,21,0,1,0.49,0.51,High Risk,Patient_606,2025-04-01 12:44:47.444351,Tissue,HbA1c,Rejected,1574,DOC-WORK-60752,Free State
+1,181,78,42,293,40.0,1.258,22,1,1,0.21,0.79,High Risk,Patient_607,2025-03-12 12:44:47.444351,Urine,Lipid Panel,Rejected,1086,DOC-WORK-40330,KwaZulu-Natal
+1,92,62,25,41,19.5,0.482,25,0,0,0.99,0.01,Low Risk,Patient_608,2025-03-05 12:44:47.444351,Blood,Insulin Sensitivity,Pending,1863,DOC-WORK-95579,KwaZulu-Natal
+0,152,82,39,272,41.5,0.27,27,0,0,0.88,0.12,Low Risk,Patient_609,2025-03-20 12:44:47.444351,Blood,HbA1c,Paid,1374,DOC-WORK-54100,North West
+1,111,62,13,182,24.0,0.138,23,0,0,0.99,0.01,Low Risk,Patient_610,2025-03-17 12:44:47.444351,Plasma,HbA1c,Rejected,1904,DOC-WORK-94813,Gauteng
+3,106,54,21,158,30.9,0.292,24,0,0,0.96,0.04,Low Risk,Patient_611,2024-11-13 12:44:47.444351,Urine,Lipid Panel,Paid,1803,DOC-WORK-64465,Limpopo
+3,174,58,22,194,32.9,0.593,36,1,1,0.05,0.95,High Risk,Patient_612,2024-11-29 12:44:47.444351,Urine,HbA1c,Pending,1387,DOC-WORK-11629,Mpumalanga
+7,168,88,42,321,38.2,0.787,40,1,1,0.03,0.97,High Risk,Patient_613,2025-01-29 12:44:47.444351,Plasma,Lipid Panel,Rejected,1739,DOC-WORK-75256,Limpopo
+6,105,80,28,0,32.5,0.878,26,0,0,0.89,0.11,Low Risk,Patient_614,2025-05-26 12:44:47.444351,Urine,Glucose Test,Rejected,1315,DOC-WORK-10099,Free State
+11,138,74,26,144,36.1,0.557,50,1,1,0.09,0.91,High Risk,Patient_615,2025-07-28 12:44:47.444351,Blood,HbA1c,Paid,1793,DOC-WORK-98570,Western Cape
+3,106,72,0,0,25.8,0.207,27,0,0,0.99,0.01,Low Risk,Patient_616,2024-12-24 12:44:47.444351,Plasma,HbA1c,Paid,1221,DOC-WORK-93077,Eastern Cape
+6,117,96,0,0,28.7,0.157,30,0,0,0.88,0.12,Low Risk,Patient_617,2024-11-15 12:44:47.444351,Tissue,Insulin Sensitivity,Rejected,1630,DOC-WORK-12490,Gauteng
+2,68,62,13,15,20.1,0.257,23,0,0,0.99,0.01,Low Risk,Patient_618,2024-09-15 12:44:47.444351,Urine,Lipid Panel,Rejected,1955,DOC-WORK-79160,Mpumalanga
+9,112,82,24,0,28.2,1.282,50,1,1,0.15,0.85,High Risk,Patient_619,2025-09-07 12:44:47.444351,Tissue,Lipid Panel,Paid,1786,DOC-WORK-40065,Western Cape
+0,119,0,0,0,32.4,0.141,24,1,1,0.21,0.79,High Risk,Patient_620,2025-05-24 12:44:47.444351,Plasma,HbA1c,Rejected,1415,DOC-WORK-16821,Mpumalanga
+2,112,86,42,160,38.4,0.246,28,0,0,0.77,0.23,Low Risk,Patient_621,2025-03-30 12:44:47.444351,Urine,HbA1c,Paid,1893,DOC-WORK-11181,Mpumalanga
+2,92,76,20,0,24.2,1.698,28,0,0,0.92,0.08,Low Risk,Patient_622,2024-09-28 12:44:47.444351,Urine,Glucose Test,Paid,1406,DOC-WORK-98465,Northern Cape
+6,183,94,0,0,40.8,1.461,45,0,0,0.68,0.32,Low Risk,Patient_623,2025-03-20 12:44:47.444351,Tissue,Lipid Panel,Paid,1966,DOC-WORK-34862,Eastern Cape
+0,94,70,27,115,43.5,0.347,21,0,0,0.98,0.02,Low Risk,Patient_624,2024-10-06 12:44:47.444351,Tissue,Glucose Test,Pending,1164,DOC-WORK-10306,Mpumalanga
+2,108,64,0,0,30.8,0.158,21,0,0,0.83,0.17,Low Risk,Patient_625,2024-09-14 12:44:47.444351,Tissue,Insulin Sensitivity,Paid,1999,DOC-WORK-58632,Eastern Cape
+4,90,88,47,54,37.7,0.362,29,0,0,0.94,0.06,Low Risk,Patient_626,2025-06-28 12:44:47.444351,Plasma,Lipid Panel,Paid,1725,DOC-WORK-49217,Eastern Cape
+0,125,68,0,0,24.7,0.206,21,0,0,0.95,0.05,Low Risk,Patient_627,2025-05-29 12:44:47.444351,Tissue,Insulin Sensitivity,Paid,1877,DOC-WORK-96776,North West
+0,132,78,0,0,32.4,0.393,21,0,0,0.84,0.16,Low Risk,Patient_628,2025-04-23 12:44:47.444351,Urine,Glucose Test,Paid,1401,DOC-WORK-56087,Gauteng
+5,128,80,0,0,34.6,0.144,45,0,0,0.85,0.15,Low Risk,Patient_629,2025-04-09 12:44:47.444351,Blood,Lipid Panel,Pending,1664,DOC-WORK-25614,Mpumalanga
+4,94,65,22,0,24.7,0.148,21,0,0,1.0,0.0,Low Risk,Patient_630,2025-08-17 12:44:47.444351,Plasma,Lipid Panel,Pending,1854,DOC-WORK-24200,KwaZulu-Natal
+7,114,64,0,0,27.4,0.732,34,1,1,0.21,0.79,High Risk,Patient_631,2024-09-21 12:44:47.444351,Plasma,Insulin Sensitivity,Pending,1793,DOC-WORK-64094,KwaZulu-Natal
+0,102,78,40,90,34.5,0.238,24,0,0,0.97,0.03,Low Risk,Patient_632,2024-12-29 12:44:47.444351,Blood,Insulin Sensitivity,Paid,1193,DOC-WORK-78109,North West
+2,111,60,0,0,26.2,0.343,23,0,0,0.97,0.03,Low Risk,Patient_633,2025-08-16 12:44:47.444351,Blood,Glucose Test,Paid,1442,DOC-WORK-39064,Free State
+1,128,82,17,183,27.5,0.115,22,0,0,0.93,0.07,Low Risk,Patient_634,2024-09-23 12:44:47.444351,Blood,Glucose Test,Rejected,1729,DOC-WORK-35948,KwaZulu-Natal
+10,92,62,0,0,25.9,0.167,31,0,0,0.94,0.06,Low Risk,Patient_635,2025-08-05 12:44:47.444351,Blood,Glucose Test,Pending,1522,DOC-WORK-32171,North West
+13,104,72,0,0,31.2,0.465,38,1,0,0.56,0.44,Low Risk,Patient_636,2025-05-04 12:44:47.444351,Tissue,HbA1c,Pending,1297,DOC-WORK-55603,Northern Cape
+5,104,74,0,0,28.8,0.153,48,0,0,0.62,0.38,Low Risk,Patient_637,2025-07-10 12:44:47.444351,Tissue,Insulin Sensitivity,Paid,1044,DOC-WORK-24792,Gauteng
+2,94,76,18,66,31.6,0.649,23,0,0,0.97,0.03,Low Risk,Patient_638,2025-08-06 12:44:47.444351,Tissue,Glucose Test,Pending,1637,DOC-WORK-91154,Limpopo
+7,97,76,32,91,40.9,0.871,32,1,1,0.22,0.78,High Risk,Patient_639,2024-10-04 12:44:47.444351,Plasma,Glucose Test,Pending,1934,DOC-WORK-24807,Free State
+1,100,74,12,46,19.5,0.149,28,0,0,1.0,0.0,Low Risk,Patient_640,2025-01-24 12:44:47.444351,Tissue,HbA1c,Paid,1500,DOC-WORK-17742,KwaZulu-Natal
+0,102,86,17,105,29.3,0.695,27,0,0,0.96,0.04,Low Risk,Patient_641,2025-05-15 12:44:47.444351,Urine,Lipid Panel,Rejected,1413,DOC-WORK-34219,Limpopo
+4,128,70,0,0,34.3,0.303,24,0,0,0.84,0.16,Low Risk,Patient_642,2025-05-20 12:44:47.444351,Blood,Glucose Test,Rejected,1894,DOC-WORK-83879,Limpopo
+6,147,80,0,0,29.5,0.178,50,1,1,0.27,0.73,High Risk,Patient_643,2025-01-09 12:44:47.444351,Tissue,Glucose Test,Pending,1128,DOC-WORK-88055,Eastern Cape
+4,90,0,0,0,28.0,0.61,31,0,0,0.91,0.09,Low Risk,Patient_644,2024-12-15 12:44:47.444351,Blood,Glucose Test,Rejected,1565,DOC-WORK-92670,Western Cape
+3,103,72,30,152,27.6,0.73,27,0,0,0.95,0.05,Low Risk,Patient_645,2024-11-22 12:44:47.444351,Tissue,HbA1c,Pending,1134,DOC-WORK-10292,North West
+2,157,74,35,440,39.4,0.134,30,0,0,0.67,0.33,Low Risk,Patient_646,2025-04-20 12:44:47.444351,Plasma,Glucose Test,Pending,1720,DOC-WORK-95777,Western Cape
+1,167,74,17,144,23.4,0.447,33,1,1,0.17,0.83,High Risk,Patient_647,2025-01-05 12:44:47.444351,Tissue,HbA1c,Paid,1860,DOC-WORK-43397,Gauteng
+0,179,50,36,159,37.8,0.455,22,1,1,0.09,0.91,High Risk,Patient_648,2025-06-19 12:44:47.444351,Urine,HbA1c,Rejected,1170,DOC-WORK-87817,Western Cape
+11,136,84,35,130,28.3,0.26,42,1,0,0.57,0.43,Low Risk,Patient_649,2024-11-27 12:44:47.444351,Tissue,Insulin Sensitivity,Paid,1096,DOC-WORK-79107,KwaZulu-Natal
+0,107,60,25,0,26.4,0.133,23,0,0,1.0,0.0,Low Risk,Patient_650,2025-04-01 12:44:47.444351,Urine,Glucose Test,Rejected,1497,DOC-WORK-90320,North West
+1,91,54,25,100,25.2,0.234,23,0,0,0.99,0.01,Low Risk,Patient_651,2025-04-02 12:44:47.444351,Blood,HbA1c,Pending,1874,DOC-WORK-76050,Limpopo
+1,117,60,23,106,33.8,0.466,27,0,0,0.97,0.03,Low Risk,Patient_652,2025-04-24 12:44:47.444351,Tissue,Glucose Test,Paid,1690,DOC-WORK-85846,North West
+5,123,74,40,77,34.1,0.269,28,0,0,0.94,0.06,Low Risk,Patient_653,2025-06-19 12:44:47.444351,Tissue,HbA1c,Paid,1715,DOC-WORK-73336,Northern Cape
+2,120,54,0,0,26.8,0.455,27,0,0,0.95,0.05,Low Risk,Patient_654,2025-02-25 12:44:47.444351,Blood,HbA1c,Pending,1727,DOC-WORK-21632,Western Cape
+1,106,70,28,135,34.2,0.142,22,0,0,1.0,0.0,Low Risk,Patient_655,2025-03-17 12:44:47.444351,Plasma,Insulin Sensitivity,Rejected,1760,DOC-WORK-65538,KwaZulu-Natal
+2,155,52,27,540,38.7,0.24,25,1,1,0.22,0.78,High Risk,Patient_656,2025-04-15 12:44:47.444351,Blood,Lipid Panel,Rejected,1173,DOC-WORK-54511,Gauteng
+2,101,58,35,90,21.8,0.155,22,0,0,0.99,0.01,Low Risk,Patient_657,2024-10-10 12:44:47.444351,Blood,Lipid Panel,Paid,1926,DOC-WORK-16217,Mpumalanga
+1,120,80,48,200,38.9,1.162,41,0,0,0.73,0.27,Low Risk,Patient_658,2025-06-02 12:44:47.444351,Blood,Lipid Panel,Paid,1242,DOC-WORK-64196,Western Cape
+11,127,106,0,0,39.0,0.19,51,0,0,0.83,0.17,Low Risk,Patient_659,2025-05-20 12:44:47.444351,Blood,Lipid Panel,Paid,1411,DOC-WORK-82592,Mpumalanga
+3,80,82,31,70,34.2,1.292,27,1,0,0.81,0.19,Low Risk,Patient_660,2025-07-26 12:44:47.444351,Plasma,HbA1c,Pending,1194,DOC-WORK-72763,North West
+10,162,84,0,0,27.7,0.182,54,0,0,0.75,0.25,Low Risk,Patient_661,2025-04-28 12:44:47.444351,Blood,HbA1c,Rejected,1008,DOC-WORK-47604,Northern Cape
+1,199,76,43,0,42.9,1.394,22,1,1,0.12,0.88,High Risk,Patient_662,2024-09-16 12:44:47.444351,Tissue,HbA1c,Pending,1827,DOC-WORK-44384,KwaZulu-Natal
+8,167,106,46,231,37.6,0.165,43,1,1,0.19,0.81,High Risk,Patient_663,2025-01-12 12:44:47.444351,Urine,Lipid Panel,Pending,1697,DOC-WORK-95547,KwaZulu-Natal
+9,145,80,46,130,37.9,0.637,40,1,1,0.1,0.9,High Risk,Patient_664,2025-06-03 12:44:47.444351,Blood,Insulin Sensitivity,Paid,1019,DOC-WORK-36609,Eastern Cape
+6,115,60,39,0,33.7,0.245,40,1,1,0.19,0.81,High Risk,Patient_665,2024-11-08 12:44:47.444351,Tissue,HbA1c,Pending,1555,DOC-WORK-87190,KwaZulu-Natal
+1,112,80,45,132,34.8,0.217,24,0,0,0.95,0.05,Low Risk,Patient_666,2025-05-03 12:44:47.444351,Urine,Glucose Test,Pending,1864,DOC-WORK-92302,Free State
+4,145,82,18,0,32.5,0.235,70,1,1,0.19,0.81,High Risk,Patient_667,2024-11-04 12:44:47.444351,Tissue,Glucose Test,Paid,1830,DOC-WORK-72116,Free State
+10,111,70,27,0,27.5,0.141,40,1,0,0.71,0.29,Low Risk,Patient_668,2025-07-19 12:44:47.444351,Blood,HbA1c,Pending,1891,DOC-WORK-49265,KwaZulu-Natal
+6,98,58,33,190,34.0,0.43,43,0,0,0.69,0.31,Low Risk,Patient_669,2024-12-26 12:44:47.444351,Plasma,HbA1c,Rejected,1276,DOC-WORK-62538,Mpumalanga
+9,154,78,30,100,30.9,0.164,45,0,0,0.73,0.27,Low Risk,Patient_670,2024-10-06 12:44:47.444351,Tissue,Insulin Sensitivity,Paid,1630,DOC-WORK-29819,Northern Cape
+6,165,68,26,168,33.6,0.631,49,0,0,0.65,0.35,Low Risk,Patient_671,2025-01-17 12:44:47.444351,Tissue,Glucose Test,Paid,1915,DOC-WORK-75318,Free State
+1,99,58,10,0,25.4,0.551,21,0,0,1.0,0.0,Low Risk,Patient_672,2024-12-29 12:44:47.444351,Tissue,HbA1c,Paid,1416,DOC-WORK-61187,Mpumalanga
+10,68,106,23,49,35.5,0.285,47,0,0,0.92,0.08,Low Risk,Patient_673,2024-10-27 12:44:47.444351,Tissue,HbA1c,Paid,1190,DOC-WORK-99852,Western Cape
+3,123,100,35,240,57.3,0.88,22,0,0,0.86,0.14,Low Risk,Patient_674,2025-07-14 12:44:47.444351,Blood,Lipid Panel,Rejected,1613,DOC-WORK-23175,Western Cape
+8,91,82,0,0,35.6,0.587,68,0,0,0.92,0.08,Low Risk,Patient_675,2025-03-21 12:44:47.444351,Plasma,Glucose Test,Paid,1160,DOC-WORK-11621,Eastern Cape
+6,195,70,0,0,30.9,0.328,31,1,1,0.1,0.9,High Risk,Patient_676,2025-05-08 12:44:47.444351,Tissue,HbA1c,Rejected,1274,DOC-WORK-98533,Eastern Cape
+9,156,86,0,0,24.8,0.23,53,1,1,0.28,0.72,High Risk,Patient_677,2024-11-12 12:44:47.444351,Tissue,Insulin Sensitivity,Pending,1422,DOC-WORK-46534,Eastern Cape
+0,93,60,0,0,35.3,0.263,25,0,0,0.89,0.11,Low Risk,Patient_678,2025-03-04 12:44:47.444351,Plasma,Insulin Sensitivity,Rejected,1230,DOC-WORK-91105,Gauteng
+3,121,52,0,0,36.0,0.127,25,1,1,0.17,0.83,High Risk,Patient_679,2025-08-06 12:44:47.444351,Urine,Insulin Sensitivity,Rejected,1265,DOC-WORK-68143,North West
+2,101,58,17,265,24.2,0.614,23,0,0,1.0,0.0,Low Risk,Patient_680,2025-07-07 12:44:47.444351,Blood,HbA1c,Pending,1225,DOC-WORK-82935,Limpopo
+2,56,56,28,45,24.2,0.332,22,0,0,1.0,0.0,Low Risk,Patient_681,2025-03-14 12:44:47.444351,Urine,Glucose Test,Rejected,1005,DOC-WORK-79431,Northern Cape
+0,162,76,36,0,49.6,0.364,26,1,1,0.11,0.89,High Risk,Patient_682,2024-11-30 12:44:47.444351,Urine,Insulin Sensitivity,Rejected,1861,DOC-WORK-37662,North West
+0,95,64,39,105,44.6,0.366,22,0,0,0.95,0.05,Low Risk,Patient_683,2025-03-25 12:44:47.444351,Blood,Lipid Panel,Rejected,1333,DOC-WORK-63128,Eastern Cape
+4,125,80,0,0,32.3,0.536,27,1,1,0.26,0.74,High Risk,Patient_684,2025-01-21 12:44:47.444351,Blood,Glucose Test,Paid,1353,DOC-WORK-57852,Free State
+5,136,82,0,0,0.0,0.64,69,0,0,0.9,0.1,Low Risk,Patient_685,2025-02-27 12:44:47.444351,Tissue,HbA1c,Pending,1888,DOC-WORK-41111,Mpumalanga
+2,129,74,26,205,33.2,0.591,25,0,0,0.82,0.18,Low Risk,Patient_686,2025-02-02 12:44:47.444351,Blood,Insulin Sensitivity,Rejected,1614,DOC-WORK-24020,Northern Cape
+3,130,64,0,0,23.1,0.314,22,0,0,0.93,0.07,Low Risk,Patient_687,2025-01-15 12:44:47.444351,Blood,Glucose Test,Rejected,1559,DOC-WORK-95148,Free State
+1,107,50,19,0,28.3,0.181,29,0,0,0.9,0.1,Low Risk,Patient_688,2024-12-29 12:44:47.444351,Urine,HbA1c,Rejected,1494,DOC-WORK-24352,Limpopo
+1,140,74,26,180,24.1,0.828,23,0,0,0.97,0.03,Low Risk,Patient_689,2024-11-12 12:44:47.444351,Blood,Lipid Panel,Pending,1706,DOC-WORK-87950,Mpumalanga
+1,144,82,46,180,46.1,0.335,46,1,1,0.06,0.94,High Risk,Patient_690,2025-06-03 12:44:47.444351,Tissue,Lipid Panel,Pending,1020,DOC-WORK-15001,Mpumalanga
+8,107,80,0,0,24.6,0.856,34,0,0,0.75,0.25,Low Risk,Patient_691,2025-08-14 12:44:47.444351,Plasma,HbA1c,Paid,1635,DOC-WORK-70353,Western Cape
+13,158,114,0,0,42.3,0.257,44,1,1,0.36,0.64,High Risk,Patient_692,2024-09-14 12:44:47.444351,Urine,Insulin Sensitivity,Rejected,1430,DOC-WORK-45399,Free State
+2,121,70,32,95,39.1,0.886,23,0,0,0.82,0.18,Low Risk,Patient_693,2024-10-25 12:44:47.444351,Urine,Insulin Sensitivity,Pending,1554,DOC-WORK-29116,Northern Cape
+7,129,68,49,125,38.5,0.439,43,1,1,0.09,0.91,High Risk,Patient_694,2025-03-31 12:44:47.444351,Tissue,Glucose Test,Paid,1112,DOC-WORK-20180,North West
+2,90,60,0,0,23.5,0.191,25,0,0,0.99,0.01,Low Risk,Patient_695,2024-09-26 12:44:47.444351,Tissue,Lipid Panel,Paid,1699,DOC-WORK-85086,KwaZulu-Natal
+7,142,90,24,480,30.4,0.128,43,1,1,0.17,0.83,High Risk,Patient_696,2025-01-15 12:44:47.444351,Blood,Glucose Test,Pending,1693,DOC-WORK-74547,KwaZulu-Natal
+3,169,74,19,125,29.9,0.268,31,1,1,0.14,0.86,High Risk,Patient_697,2025-06-01 12:44:47.444351,Tissue,HbA1c,Paid,1223,DOC-WORK-12360,Free State
+0,99,0,0,0,25.0,0.253,22,0,0,0.99,0.01,Low Risk,Patient_698,2025-06-10 12:44:47.444351,Blood,Lipid Panel,Pending,1909,DOC-WORK-55951,Limpopo
+4,127,88,11,155,34.5,0.598,28,0,0,0.8,0.2,Low Risk,Patient_699,2024-11-06 12:44:47.444351,Plasma,HbA1c,Pending,1537,DOC-WORK-18883,KwaZulu-Natal
+4,118,70,0,0,44.5,0.904,26,0,0,0.77,0.23,Low Risk,Patient_700,2025-08-18 12:44:47.444351,Tissue,Lipid Panel,Pending,1626,DOC-WORK-36029,Free State
+2,122,76,27,200,35.9,0.483,26,0,0,0.98,0.02,Low Risk,Patient_701,2025-04-07 12:44:47.444351,Urine,HbA1c,Rejected,1161,DOC-WORK-73609,Limpopo
+6,125,78,31,0,27.6,0.565,49,1,1,0.27,0.73,High Risk,Patient_702,2025-04-26 12:44:47.444351,Plasma,Glucose Test,Pending,1529,DOC-WORK-44736,Gauteng
+1,168,88,29,0,35.0,0.905,52,1,1,0.04,0.96,High Risk,Patient_703,2025-07-10 12:44:47.444351,Plasma,Lipid Panel,Rejected,1817,DOC-WORK-92980,Limpopo
+2,129,0,0,0,38.5,0.304,41,0,0,0.69,0.31,Low Risk,Patient_704,2024-11-11 12:44:47.444351,Blood,Lipid Panel,Paid,1951,DOC-WORK-91462,Gauteng
+4,110,76,20,100,28.4,0.118,27,0,0,0.98,0.02,Low Risk,Patient_705,2024-12-03 12:44:47.444351,Tissue,Glucose Test,Pending,1415,DOC-WORK-53518,Western Cape
+6,80,80,36,0,39.8,0.177,28,0,0,0.93,0.07,Low Risk,Patient_706,2025-08-08 12:44:47.444351,Plasma,HbA1c,Paid,1838,DOC-WORK-13677,Eastern Cape
+10,115,0,0,0,0.0,0.261,30,1,0,0.79,0.21,Low Risk,Patient_707,2025-01-26 12:44:47.444351,Urine,Lipid Panel,Rejected,1088,DOC-WORK-49651,Eastern Cape
+2,127,46,21,335,34.4,0.176,22,0,0,0.92,0.08,Low Risk,Patient_708,2025-02-20 12:44:47.444351,Blood,Glucose Test,Paid,1326,DOC-WORK-61162,Free State
+9,164,78,0,0,32.8,0.148,45,1,1,0.16,0.84,High Risk,Patient_709,2025-01-22 12:44:47.444351,Urine,Glucose Test,Rejected,1771,DOC-WORK-44105,Eastern Cape
+2,93,64,32,160,38.0,0.674,23,1,1,0.28,0.72,High Risk,Patient_710,2025-05-02 12:44:47.444351,Tissue,HbA1c,Rejected,1437,DOC-WORK-99190,KwaZulu-Natal
+3,158,64,13,387,31.2,0.295,24,0,0,0.79,0.21,Low Risk,Patient_711,2025-02-27 12:44:47.444351,Tissue,Lipid Panel,Paid,1482,DOC-WORK-31963,Northern Cape
+5,126,78,27,22,29.6,0.439,40,0,0,0.8,0.2,Low Risk,Patient_712,2025-02-08 12:44:47.444351,Blood,HbA1c,Paid,1474,DOC-WORK-33469,Mpumalanga
+10,129,62,36,0,41.2,0.441,38,1,1,0.15,0.85,High Risk,Patient_713,2025-01-31 12:44:47.444351,Tissue,HbA1c,Rejected,1175,DOC-WORK-44700,Eastern Cape
+0,134,58,20,291,26.4,0.352,21,0,0,0.98,0.02,Low Risk,Patient_714,2025-01-22 12:44:47.444351,Blood,Insulin Sensitivity,Rejected,1612,DOC-WORK-74980,Free State
+3,102,74,0,0,29.5,0.121,32,0,0,0.62,0.38,Low Risk,Patient_715,2025-07-20 12:44:47.444351,Urine,HbA1c,Paid,1634,DOC-WORK-41372,Limpopo
+7,187,50,33,392,33.9,0.826,34,1,1,0.08,0.92,High Risk,Patient_716,2024-11-08 12:44:47.444351,Plasma,Insulin Sensitivity,Pending,1814,DOC-WORK-29926,Western Cape
+3,173,78,39,185,33.8,0.97,31,1,1,0.09,0.91,High Risk,Patient_717,2025-06-28 12:44:47.444351,Plasma,Insulin Sensitivity,Paid,1924,DOC-WORK-40079,Western Cape
+10,94,72,18,0,23.1,0.595,56,0,0,0.95,0.05,Low Risk,Patient_718,2025-02-16 12:44:47.444351,Urine,Insulin Sensitivity,Paid,1643,DOC-WORK-76790,Gauteng
+1,108,60,46,178,35.5,0.415,24,0,0,0.93,0.07,Low Risk,Patient_719,2024-10-18 12:44:47.444351,Tissue,Insulin Sensitivity,Rejected,1108,DOC-WORK-88941,Eastern Cape
+5,97,76,27,0,35.6,0.378,52,1,1,0.31,0.69,High Risk,Patient_720,2025-01-10 12:44:47.444351,Urine,Glucose Test,Rejected,1394,DOC-WORK-33528,KwaZulu-Natal
+4,83,86,19,0,29.3,0.317,34,0,0,0.86,0.14,Low Risk,Patient_721,2025-06-24 12:44:47.444351,Urine,Glucose Test,Rejected,1797,DOC-WORK-46986,Mpumalanga
+1,114,66,36,200,38.1,0.289,21,0,0,0.95,0.05,Low Risk,Patient_722,2025-03-22 12:44:47.444351,Plasma,Lipid Panel,Pending,1477,DOC-WORK-45196,North West
+1,149,68,29,127,29.3,0.349,42,1,1,0.15,0.85,High Risk,Patient_723,2025-01-11 12:44:47.444351,Tissue,Glucose Test,Pending,1673,DOC-WORK-15826,Western Cape
+5,117,86,30,105,39.1,0.251,42,0,0,0.89,0.11,Low Risk,Patient_724,2025-02-27 12:44:47.444351,Plasma,Lipid Panel,Paid,1361,DOC-WORK-20109,Northern Cape
+1,111,94,0,0,32.8,0.265,45,0,0,0.86,0.14,Low Risk,Patient_725,2024-09-20 12:44:47.444351,Plasma,Lipid Panel,Rejected,1577,DOC-WORK-41963,North West
+4,112,78,40,0,39.4,0.236,38,0,0,0.68,0.32,Low Risk,Patient_726,2025-02-13 12:44:47.444351,Tissue,HbA1c,Pending,1995,DOC-WORK-18010,Limpopo
+1,116,78,29,180,36.1,0.496,25,0,0,0.97,0.03,Low Risk,Patient_727,2025-04-26 12:44:47.444351,Urine,Insulin Sensitivity,Paid,1428,DOC-WORK-86254,Northern Cape
+0,141,84,26,0,32.4,0.433,22,0,0,0.89,0.11,Low Risk,Patient_728,2024-12-16 12:44:47.444351,Urine,Glucose Test,Rejected,1121,DOC-WORK-76495,Gauteng
+2,175,88,0,0,22.9,0.326,22,0,1,0.48,0.52,High Risk,Patient_729,2025-08-02 12:44:47.444351,Plasma,Glucose Test,Rejected,1085,DOC-WORK-44215,Northern Cape
+2,92,52,0,0,30.1,0.141,22,0,0,0.93,0.07,Low Risk,Patient_730,2024-11-22 12:44:47.444351,Plasma,Lipid Panel,Rejected,1592,DOC-WORK-18743,Free State
+3,130,78,23,79,28.4,0.323,34,1,1,0.28,0.72,High Risk,Patient_731,2024-12-07 12:44:47.444351,Plasma,Insulin Sensitivity,Rejected,1546,DOC-WORK-20194,Northern Cape
+8,120,86,0,0,28.4,0.259,22,1,0,0.71,0.29,Low Risk,Patient_732,2024-09-11 12:44:47.444351,Urine,Lipid Panel,Rejected,1545,DOC-WORK-51355,North West
+2,174,88,37,120,44.5,0.646,24,1,1,0.08,0.92,High Risk,Patient_733,2024-10-06 12:44:47.444351,Urine,Lipid Panel,Paid,1268,DOC-WORK-21467,Mpumalanga
+2,106,56,27,165,29.0,0.426,22,0,0,1.0,0.0,Low Risk,Patient_734,2024-10-04 12:44:47.444351,Plasma,HbA1c,Paid,1444,DOC-WORK-76246,KwaZulu-Natal
+2,105,75,0,0,23.3,0.56,53,0,0,0.76,0.24,Low Risk,Patient_735,2024-12-20 12:44:47.444351,Urine,HbA1c,Rejected,1376,DOC-WORK-83739,Limpopo
+4,95,60,32,0,35.4,0.284,28,0,0,0.95,0.05,Low Risk,Patient_736,2024-09-24 12:44:47.444351,Tissue,Glucose Test,Paid,1837,DOC-WORK-45823,Eastern Cape
+0,126,86,27,120,27.4,0.515,21,0,0,0.95,0.05,Low Risk,Patient_737,2025-04-17 12:44:47.444351,Tissue,Insulin Sensitivity,Rejected,1030,DOC-WORK-63255,KwaZulu-Natal
+8,65,72,23,0,32.0,0.6,42,0,0,0.88,0.12,Low Risk,Patient_738,2025-05-03 12:44:47.444351,Urine,Insulin Sensitivity,Pending,1661,DOC-WORK-63331,Mpumalanga
+2,99,60,17,160,36.6,0.453,21,0,0,0.98,0.02,Low Risk,Patient_739,2024-12-19 12:44:47.444351,Blood,HbA1c,Paid,1393,DOC-WORK-18895,Free State
+1,102,74,0,0,39.5,0.293,42,1,1,0.22,0.78,High Risk,Patient_740,2025-01-03 12:44:47.444351,Blood,Glucose Test,Pending,1553,DOC-WORK-95009,Free State
+11,120,80,37,150,42.3,0.785,48,1,1,0.08,0.92,High Risk,Patient_741,2025-06-25 12:44:47.444351,Blood,Insulin Sensitivity,Rejected,1021,DOC-WORK-34810,Free State
+3,102,44,20,94,30.8,0.4,26,0,0,0.92,0.08,Low Risk,Patient_742,2025-07-03 12:44:47.444351,Blood,Glucose Test,Paid,1939,DOC-WORK-97082,Eastern Cape
+1,109,58,18,116,28.5,0.219,22,0,0,1.0,0.0,Low Risk,Patient_743,2025-03-09 12:44:47.444351,Plasma,Lipid Panel,Paid,1256,DOC-WORK-94780,Free State
+9,140,94,0,0,32.7,0.734,45,1,1,0.17,0.83,High Risk,Patient_744,2024-11-25 12:44:47.444351,Plasma,Lipid Panel,Pending,1687,DOC-WORK-90027,Northern Cape
+13,153,88,37,140,40.6,1.174,39,0,0,0.71,0.29,Low Risk,Patient_745,2024-10-20 12:44:47.444351,Blood,Glucose Test,Pending,1934,DOC-WORK-16107,Western Cape
+12,100,84,33,105,30.0,0.488,46,0,0,0.75,0.25,Low Risk,Patient_746,2025-02-08 12:44:47.444351,Tissue,Glucose Test,Rejected,1535,DOC-WORK-59385,North West
+1,147,94,41,0,49.3,0.358,27,1,1,0.07,0.93,High Risk,Patient_747,2025-07-16 12:44:47.444351,Plasma,Lipid Panel,Paid,1696,DOC-WORK-18317,Free State
+1,81,74,41,57,46.3,1.096,32,0,0,0.88,0.12,Low Risk,Patient_748,2025-06-19 12:44:47.444351,Tissue,Glucose Test,Paid,1659,DOC-WORK-79330,Free State
+3,187,70,22,200,36.4,0.408,36,1,1,0.08,0.92,High Risk,Patient_749,2025-07-03 12:44:47.444351,Plasma,Lipid Panel,Rejected,1093,DOC-WORK-77733,KwaZulu-Natal
+6,162,62,0,0,24.3,0.178,50,1,1,0.18,0.82,High Risk,Patient_750,2025-09-08 12:44:47.444351,Tissue,Insulin Sensitivity,Rejected,1992,DOC-WORK-37993,Western Cape
+4,136,70,0,0,31.2,1.182,22,1,1,0.22,0.78,High Risk,Patient_751,2024-11-27 12:44:47.444351,Plasma,Insulin Sensitivity,Rejected,1121,DOC-WORK-81359,Eastern Cape
+1,121,78,39,74,39.0,0.261,28,0,0,0.99,0.01,Low Risk,Patient_752,2025-01-04 12:44:47.444351,Blood,Glucose Test,Paid,1771,DOC-WORK-94266,Gauteng
+3,108,62,24,0,26.0,0.223,25,0,0,0.97,0.03,Low Risk,Patient_753,2024-10-27 12:44:47.444351,Urine,Insulin Sensitivity,Rejected,1099,DOC-WORK-35233,Gauteng
+0,181,88,44,510,43.3,0.222,26,1,1,0.14,0.86,High Risk,Patient_754,2024-11-23 12:44:47.444351,Blood,Lipid Panel,Rejected,1851,DOC-WORK-77070,Gauteng
+8,154,78,32,0,32.4,0.443,45,1,1,0.34,0.66,High Risk,Patient_755,2025-04-22 12:44:47.444351,Plasma,Lipid Panel,Rejected,1573,DOC-WORK-96925,Eastern Cape
+1,128,88,39,110,36.5,1.057,37,1,1,0.18,0.82,High Risk,Patient_756,2024-10-14 12:44:47.444351,Plasma,Lipid Panel,Pending,1124,DOC-WORK-71633,Gauteng
+7,137,90,41,0,32.0,0.391,39,0,0,0.8,0.2,Low Risk,Patient_757,2024-11-24 12:44:47.444351,Tissue,Lipid Panel,Rejected,1893,DOC-WORK-37815,Northern Cape
+0,123,72,0,0,36.3,0.258,52,1,1,0.12,0.88,High Risk,Patient_758,2025-02-23 12:44:47.444351,Plasma,HbA1c,Paid,1820,DOC-WORK-95025,KwaZulu-Natal
+1,106,76,0,0,37.5,0.197,26,0,0,0.9,0.1,Low Risk,Patient_759,2025-08-19 12:44:47.444351,Blood,Glucose Test,Rejected,1341,DOC-WORK-68723,North West
+6,190,92,0,0,35.5,0.278,66,1,1,0.14,0.86,High Risk,Patient_760,2025-06-21 12:44:47.444351,Urine,Lipid Panel,Pending,1700,DOC-WORK-97571,Mpumalanga
+2,88,58,26,16,28.4,0.766,22,0,0,0.95,0.05,Low Risk,Patient_761,2025-04-23 12:44:47.444351,Tissue,Lipid Panel,Rejected,1319,DOC-WORK-24463,Gauteng
+9,170,74,31,0,44.0,0.403,43,1,1,0.05,0.95,High Risk,Patient_762,2025-05-17 12:44:47.444351,Blood,HbA1c,Rejected,1366,DOC-WORK-40478,Limpopo
+9,89,62,0,0,22.5,0.142,33,0,0,0.99,0.01,Low Risk,Patient_763,2024-09-18 12:44:47.444351,Plasma,Glucose Test,Pending,1419,DOC-WORK-15398,Gauteng
+10,101,76,48,180,32.9,0.171,63,0,0,0.51,0.49,Low Risk,Patient_764,2025-01-07 12:44:47.444351,Tissue,Lipid Panel,Rejected,1490,DOC-WORK-59450,Mpumalanga
+2,122,70,27,0,36.8,0.34,27,0,0,0.75,0.25,Low Risk,Patient_765,2025-06-05 12:44:47.444351,Plasma,Insulin Sensitivity,Rejected,1754,DOC-WORK-16733,North West
+5,121,72,23,112,26.2,0.245,30,0,0,0.96,0.04,Low Risk,Patient_766,2025-09-08 12:44:47.444351,Urine,Lipid Panel,Rejected,1728,DOC-WORK-20705,Free State
+1,126,60,0,0,30.1,0.349,47,1,1,0.16,0.84,High Risk,Patient_767,2024-11-20 12:44:47.444351,Urine,Lipid Panel,Paid,1064,DOC-WORK-58378,Mpumalanga
+1,93,70,31,0,30.4,0.315,23,0,0,0.99,0.01,Low Risk,Patient_768,2024-09-13 12:44:47.444351,Blood,HbA1c,Rejected,1324,DOC-WORK-38088,North West
